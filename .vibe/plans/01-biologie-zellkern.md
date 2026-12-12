@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -87,9 +87,10 @@ Lernende (Klasse 9-10) bauen ein DNA-Modell, wickeln es zum Chromosom auf und sc
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, weiter. Karyotyp normal erlaubt (keine Abweichungen). Mikrofoto-Satz plus geführte Zählaufgabe (Zellen je Phase, relative Dauer). Daten und Befunde, eigene Figuren: Biologie-Kurs der 10, nur wo ein Fall sie braucht. Meiose/Crossing-over mit Hochschul- oder Schulbuchquelle belegen. DNA-Zeichnung zuerst Servier/NIH BioArt, dann Commons per Web-Fetch-Agent. 3D: PDB je Struktur prüfen, vereinfachtes Modell aus Grundformen oft klarer.
 
 ### Answers
 
