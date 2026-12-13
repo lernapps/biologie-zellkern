@@ -144,15 +144,15 @@ blocks:
           - text: "Tarik hat recht, denn gleiche Anteile der Basen heißen gleiche Information."
             correct: false
             info: "Die Information steckt nicht in den Anteilen, sondern in der Reihenfolge der Basen."
-          - text: "Die Information kann verschieden sein, denn sie steckt in der Reihenfolge der Basen."
-            correct: true
-            info: "Wie bei Buchstaben: Aus den gleichen Buchstaben entstehen verschiedene Wörter."
-          - text: "Tarik hat nur recht, wenn beide Stücke dieselben Basenpaare enthalten."
+          - text: "Tarik hat nur recht, wenn beide Stücke dieselben Basenpaare enthalten, also A–T und G–C."
             correct: false
             info: "Beide Stücke enthalten ohnehin A–T und G–C. Entscheidend ist die Reihenfolge."
-          - text: "Die Information hängt von der Länge des Stücks ab, nicht von den Basen."
+          - text: "Die Information hängt von der Länge des Stücks ab, nicht von den Basen, die darin liegen."
             correct: false
             info: "Die Länge allein sagt nichts über die Information, die Basenfolge schon."
+          - text: "Die Information kann verschieden sein: Sie steckt in der Reihenfolge der Basen."
+            correct: true
+            info: "Wie bei Buchstaben: Aus den gleichen Buchstaben entstehen verschiedene Wörter."
         explanation: "Die Reihenfolge der Basen ist die Erbinformation."
       - type: number
         id: kopie-erklaeren

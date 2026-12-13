@@ -2,3 +2,13 @@
 title: "Im Zellkern: DNA und Chromosomen"
 summary: Du baust ein DNA-Modell und erklärst, wie die DNA zum Chromosom verpackt wird.
 pages: [das-brauchst-du, dna-modell, chromosomen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /im-zellkern/dna-modell/#gegenstrang-bauen
+        - /im-zellkern/dna-modell/#anteil-g
+        - /im-zellkern/dna-modell/#fehler-finden
+    - exercises:
+        - /im-zellkern/chromosomen/#dna-molekuele
+        - /im-zellkern/chromosomen/#paare-zaehlen
+        - /im-zellkern/chromosomen/#x-form-paar

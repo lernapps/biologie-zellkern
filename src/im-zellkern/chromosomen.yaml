@@ -127,33 +127,33 @@ blocks:
         id: x-form-paar
         text: "Ida sieht ein Chromosom in X-Form. Sie sagt: „Die beiden Arme sind ein homologes Paar, einer kommt vom Vater, einer von der Mutter.“ Was ist falsch?"
         options:
-          - text: "Die Arme sind zwei Chromatiden mit demselben DNA-Molekül in Kopie. Ein homologes Paar sind zwei getrennte Chromosomen."
-            correct: true
-            info: "Die zwei Hälften der X-Form sind durch Kopieren entstanden und gleich. Homologe Chromosomen sind zwei verschiedene Chromosomen."
-          - text: "Die Arme gehören beide zum Vater, weil ein Chromosom nur von einem Elternteil stammt."
+          - text: "Die Arme gehören beide zum Vater, weil jedes Chromosom nur von einem Elternteil stammt."
             correct: false
             info: "Ein Chromosom stammt von einem Elternteil, aber die beiden Arme sind keine zwei Chromosomen."
-          - text: "Nichts, denn homologe Chromosomen hängen immer am Zentromer zusammen."
+          - text: "Nichts, denn homologe Chromosomen hängen immer am Zentromer zusammen und bilden die X-Form."
             correct: false
             info: "Homologe Chromosomen sind getrennt. Am Zentromer hängen Schwesterchromatiden zusammen."
-          - text: "Die Arme haben verschiedene DNA, weil sie unterschiedlich lang sind."
+          - text: "Die Arme haben verschiedene DNA, weil sie unterschiedlich lang aussehen und sich unterscheiden."
             correct: false
-            info: "Die Arme sind verschieden lang, aber das ist die Lage des Zentromers. Die Chromatiden haben dieselbe DNA."
+            info: "Die Arme sind verschieden lang wegen der Lage des Zentromers. Die Chromatiden haben dieselbe DNA."
+          - text: "Die Arme sind zwei Kopien. Ein homologes Paar sind zwei getrennte Chromosomen."
+            correct: true
+            info: "Die zwei Hälften der X-Form sind durch Kopieren entstanden und gleich. Homologe Chromosomen sind zwei verschiedene Chromosomen."
         explanation: "Schwesterchromatiden sind Kopien. Homologe Chromosomen sind Partner mit der gleichen Aufgabe."
       - type: single-choice
         id: ohne-zentromer
         text: "Bei einem Chromosom fehlt durch einen Fehler das Zentromer, es hat aber zwei Chromatiden. Was geht bei der Teilung der Zelle schief?"
         options:
-          - text: "Die beiden Chromatiden können nicht gezielt auseinandergezogen werden, es gibt keine Stelle zum Ziehen."
-            correct: true
-            info: "Am Zentromer greifen die Fasern an. Ohne es bekommt eine Tochterzelle zu viel oder zu wenig DNA."
-          - text: "Die DNA wird nicht kopiert."
+          - text: "Die DNA wird nicht kopiert, weil das Zentromer das Kopieren der DNA steuert."
             correct: false
             info: "Das Kopieren passiert vorher und hängt nicht vom Zentromer ab."
-          - text: "Das Chromosom wickelt sich nicht um Histone."
+          - text: "Das Chromosom wickelt sich nicht um Histone, weil dort die Eiweißspulen ansetzen."
             correct: false
             info: "Das Aufwickeln um Histone hängt nicht vom Zentromer ab."
-          - text: "Aus dem Chromatid entsteht ein homologes Chromosom."
+          - text: "Die Chromatiden lassen sich nicht auseinanderziehen, es fehlt die Stelle zum Ziehen."
+            correct: true
+            info: "Am Zentromer greifen die Fasern an. Ohne es bekommt eine Tochterzelle zu viel oder zu wenig DNA."
+          - text: "Aus dem Chromatid entsteht ein homologes Chromosom, weil es kein Zentromer mehr gibt."
             correct: false
             info: "Ein Chromatid wird beim Teilen zu einem Chromosom, nie zu einem homologen Partner."
         explanation: "Das Zentromer hält die Chromatiden zusammen und ist der Angriffspunkt beim Ziehen."

@@ -2,3 +2,13 @@
 title: "Zellteilung: Mitose und Meiose"
 summary: Du schiebst Chromosomen durch die Phasen der Mitose und der Meiose und erklärst, warum Körperzellen gleich und Keimzellen halb viele Chromosomen bekommen.
 pages: [das-brauchst-du, mitose, meiose]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zellteilung/mitose/#tochterzellen
+        - /zellteilung/mitose/#zaehlen-anaphase
+        - /zellteilung/mitose/#dauer
+    - exercises:
+        - /zellteilung/meiose/#kombinationen
+        - /zellteilung/meiose/#chromatiden-meiose-1
+        - /zellteilung/meiose/#geschwister

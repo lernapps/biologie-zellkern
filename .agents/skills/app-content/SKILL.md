@@ -11,10 +11,11 @@ Biologie, Klasse 9-10, alle Länder. Orientierung: KMK-Bildungsstandards Biologi
 
 ## Competencies
 
-Strang `biologie/zellen`. Seiten in `src/<kapitel>/<seite>.yaml`.
+Strang `biologie/zellen`. Seiten in `src/<kapitel>/<seite>.yaml`; Kapitel `im-zellkern` und `zellteilung`.
 - Kapitel `im-zellkern`: `das-brauchst-du` (recap `tierzelle-pflanzenzelle`); `dna-modell`: „Ich kann mit einem einfachen DNA-Modell erklären, wie die Erbinformation in der DNA gespeichert ist.“; `chromosomen`: „Ich kann den Bau eines Chromosoms beschreiben und Ein-Chromatid-, Zwei-Chromatid- und homologe Chromosomen unterscheiden.“
 - Kapitel `zellteilung`: `das-brauchst-du` (recap `befruchtung`, `chromosomen`); `mitose`: „Ich kann den Zellzyklus mit der Mitose beschreiben und erklären, warum dabei erbgleiche Tochterzellen entstehen.“; `meiose`: „Ich kann das Prinzip der Meiose beschreiben und erklären, warum Keimzellen einen einfachen Chromosomensatz haben und Geschwister verschieden sind.“
-- Übungs-IDs je Seite werden beim Bau ergänzt (Stand: noch keine Seite gebaut).
+- Übungs-IDs je Seite: `dna-modell`: gegenstrang-bauen (Komponente DnaBausatz), anteil-g, fehler-finden, gleiche-anteile, kopie-erklaeren, messung-pruefen. `chromosomen`: dna-molekuele, paare-zaehlen, x-form-paar, ohne-zentromer, begriffe-zuordnen. `mitose`: phasen-bestimmen, tochterzellen, zaehlen-anaphase, dauer, ohne-kopieren. `meiose`: meiose-reihenfolge, kombinationen, chromatiden-meiose-1, geschwister, zweimal-kopiert.
+- Selbsteinschätzung je Kapitel in `chapter.yaml`: je Seite drei Übungen (Zahl- und Komponentenaufgaben, die ohne die Seite verständlich sind).
 
 ## Content structure
 
@@ -26,7 +27,7 @@ Zellkern, Chromosom, Chromatid, Erbinformation, DNA (Desoxyribonukleinsäure), B
 
 ## Exercise patterns
 
-Siehe Plan, Abschnitt Content method. `generated` (Gegenstrang, Zählaufgaben), `single-choice` mit Mikrofoto als `material`, `matching`, `ordering`, `true-false` mit Grund, `number` mit typischen Fehlwerten, Komponente `DnaBausatz`/`PhasenSchieber` als Übung. Daten: `src/data/basen.yaml`, `src/data/phasen.yaml`. Mindestens die Hälfte je Seite Anwenden, Erklären oder Deuten; richtige Option nicht die längste, Position gemischt, keine Regel im Aufgabentext, falsche Optionen = echte Fehlvorstellungen mit eigenem Hinweis (Beispiel-ID folgt mit der Musterseite).
+Siehe Plan, Abschnitt Content method. `generated` (Gegenstrang, Zählaufgaben), `single-choice` mit Mikrofoto als `material`, `matching`, `ordering`, `true-false` mit Grund, `number` mit typischen Fehlwerten, Komponente `DnaBausatz` als Übung (Gegenstrang bauen); `PhasenSchieber`, `ChromosomPacken` zeigen nur an (kein `answer`). Daten stehen in den Logikmodulen der Komponenten (`DnaBausatz.ts`, `PhasenSchieber.ts`), keine Datenordner nötig. Mindestens die Hälfte je Seite Anwenden, Erklären oder Deuten; richtige Option nicht die längste, Position gemischt, keine Regel im Aufgabentext, falsche Optionen = echte Fehlvorstellungen mit eigenem Hinweis (Beispiel-ID folgt mit der Musterseite).
 
 ## Figures
 
@@ -34,7 +35,7 @@ Zoom-Leiste aus #403 (`images/zoom-leiste-*.svg`, Farben cm #B85400, mm #1F6FB2,
 
 ## Sources
 
-Klexikon „DNA“ (CC BY-SA 4.0); NHGRI-Glossar (genome.gov/genetics-glossary: Deoxyribonucleic-Acid, Chromosome, Mitosis, Meiosis); de.wikipedia „Chromosom“, „Mitose“. Meiose und Crossing-over: Hochschul- oder Schulbuchquelle (vor der Seite `meiose` zu ergänzen). Nur Fakten übernommen, keine Sätze. Ungeprüft: DNA-Zahlen aus einer Primärquelle.
+Klexikon „DNA“ (CC BY-SA 4.0); NHGRI-Glossar (genome.gov/genetics-glossary: Deoxyribonucleic-Acid, Chromosome, Mitosis, Meiosis); de.wikipedia „Chromosom“, „Mitose“. Meiose, Crossing-over, Chromosom: Lernhelfer (Duden Learnattack) „Meiose“ und „Chromosomen“, DocCheck Flexikon „Meiose“, „Chromosom“, „Zellkern“ (Kerndurchmesser 5 bis 16 µm bei Säugetierzellen), alle am 2026-12-13 geöffnet. Nur Fakten übernommen, keine Sätze. Ungeprüft: DNA-Zahlen aus einer Primärquelle.
 
 ## Adding a chapter or round
 
@@ -43,4 +44,7 @@ Klexikon „DNA“ (CC BY-SA 4.0); NHGRI-Glossar (genome.gov/genetics-glossary: 
 ## Rules learned from mistakes
 
 - Nachträge 4 und 7 des Epics: keine triviale Übung; Struktur und Funktion vor jeder Frage dazu.
+- Zoom: kein MikroskopZoom, sondern `figure` mit `images/zoom-leiste-nm.svg` (aus #414).
+- Mikrofotos: Commons-API drosselt (429); Dateien von upload.wikimedia.org holen, Lizenz je Datei prüfen, Maßstab fehlt bei der Quelle (so im Alt-/Bildtext sagen).
+- Antwortoptionen: richtige Option nie die längste, Plätze gleichmäßig verteilt (Skript prüft das).
 - `lernapps create` bricht ab, wenn `.epic/` im Ordner liegt: kurz wegschieben.

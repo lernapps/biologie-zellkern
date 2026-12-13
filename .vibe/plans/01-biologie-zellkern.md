@@ -215,12 +215,12 @@ page, which a link. -->
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Zoom-Leiste nm von #414 übernehmen (Herkunft nennen). Kerndurchmesser mit geöffneter Quelle belegen. Basenpaare im Modell als eine Gruppe ausblendbar (Rückgrat bleibt). Rückmeldungen auf einen Grund je Option kürzen. Fachprüfer vorab nur über die Übungen dieser Seite. Vorschau-PR darf jetzt angelegt werden.
 - [x] Seite chromosomen: ChromosomPacken, Karyotyp (normal), 3D-Chromosom, Übungen zu Chromatid und homologen Chromosomen
-- [ ] Kapitel zellteilung: Recap-Seite (befruchtung, chromosomen) und Seite mitose: Zellzyklus, PhasenSchieber, Mikrofoto-Satz Zwiebelwurzel, geführte Zählaufgabe
-- [ ] Seite meiose: PhasenSchieber Mitose und Meiose nebeneinander, Neukombination, Crossing-over, Fall Klasse 9b, Übungen
-- [ ] Medienübersicht, Glossar, Lizenzdateien (LICENSE, LICENSE-CONTENT.md, README), Selbsteinschätzungen, Zählprüfung aller Übungen per Skript
+- [x] Kapitel zellteilung: Recap-Seite (befruchtung, chromosomen) und Seite mitose: Zellzyklus, PhasenSchieber, Mikrofoto-Satz Zwiebelwurzel, geführte Zählaufgabe
+- [x] Seite meiose: PhasenSchieber Mitose und Meiose nebeneinander, Neukombination, Crossing-over, Fall Klasse 9b, Übungen
+- [x] Medienübersicht, Glossar, Lizenzdateien (LICENSE, LICENSE-CONTENT.md, README), Selbsteinschätzungen, Zählprüfung aller Übungen per Skript
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
 - [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.

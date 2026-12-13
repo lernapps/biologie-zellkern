@@ -151,16 +151,16 @@ blocks:
         id: ohne-kopieren
         text: "Bei einer Zelle fällt die S-Phase aus, die DNA wird nicht kopiert, die Zelle teilt sich aber trotzdem. Was ist die Folge?"
         options:
-          - text: "Beide Tochterzellen bekommen zusammen nur so viel DNA wie die Mutterzelle vorher hatte. Jede hat zu wenig."
+          - text: "Die Tochterzellen bekommen zusammen nur so viel DNA wie die Mutterzelle."
             correct: true
             info: "Ohne Kopie gibt es nur einen Satz Chromatiden, der auf zwei Zellen verteilt wird."
-          - text: "Die Zelle teilt sich nicht, weil die Kernhülle nicht aufgeht."
+          - text: "Die Zelle teilt sich nicht, weil die Kernhülle ohne kopierte DNA nicht aufgeht."
             correct: false
             info: "Auch ohne Kopie kann die Teilung beginnen. Das Problem zeigt sich erst bei der Verteilung."
-          - text: "Beide Tochterzellen haben jeweils doppelt so viel DNA wie nötig."
+          - text: "Beide Tochterzellen haben jeweils doppelt so viel DNA, weil zwei Zellen entstehen."
             correct: false
             info: "Es gibt gar keine zusätzliche DNA, die verteilt werden könnte."
-          - text: "Nichts, denn die DNA wird in der Anaphase nachgebildet."
+          - text: "Nichts, denn die fehlende Kopie der DNA wird in der Anaphase einfach nachgebildet."
             correct: false
             info: "Kopiert wird nur in der S-Phase der Interphase, nicht während der Mitose."
         explanation: "Die DNA muss vor der Teilung kopiert sein, damit jede Tochterzelle einen vollständigen Satz bekommt."
