@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "strand": "biologie/zellen",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "im-zellkern/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "biologie/tierzelle-pflanzenzelle"
+    },
+    {
+      "path": "im-zellkern/dna-modell/",
+      "title": "Das DNA-Modell",
+      "competencies": [
+        "dna-modell"
+      ]
+    }
+  ]
+}
