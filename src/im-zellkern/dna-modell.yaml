@@ -192,3 +192,9 @@ blocks:
             correct: false
             info: "A paart mit T und G mit C. Nur Partner sind gleich häufig."
         explanation: "Bei G und C müssten die Anteile gleich sein."
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: "Auf der nächsten Seite siehst du, wie die zwei Meter DNA in den winzigen Zellkern passen: Die Zelle wickelt sie zu Chromosomen auf."

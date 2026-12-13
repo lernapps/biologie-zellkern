@@ -2,6 +2,8 @@
 title: Das brauchst du hier
 description: "Wiederholung: Befruchtung, Eizelle und Spermienzelle."
 recap: biologie/befruchtung
+recapTitles:
+  biologie/befruchtung: Befruchtung
 blocks:
   - type: text
     text: |

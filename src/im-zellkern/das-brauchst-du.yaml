@@ -2,6 +2,8 @@
 title: Das brauchst du hier
 description: "Wiederholung: Tierzelle und Pflanzenzelle, vor allem der Zellkern."
 recap: biologie/tierzelle-pflanzenzelle
+recapTitles:
+  biologie/tierzelle-pflanzenzelle: Tierzelle und Pflanzenzelle
 blocks:
   - type: text
     text: |

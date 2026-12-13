@@ -5,6 +5,7 @@ title: "Im Zellkern: DNA, Chromosomen und Zellteilung"
 intro: |
   In jeder Zelle deines Körpers liegt im Zellkern eine Bauanleitung. Du baust ein Modell der DNA, wickelst sie zum
   Chromosom auf und schiebst Chromosomen durch die Teilung der Zelle. So verstehst du, wie die Erbinformation gespeichert,
-  verpackt und an neue Zellen weitergegeben wird. Die Klasse 9b mit Herrn Okafor begleitet dich.
+  verpackt und an neue Zellen weitergegeben wird. Die Klasse 9b begleitet dich. Ihr Biologielehrer ist Herr Okafor. Lena, Tarik, Mia, Ida und Karim sind 14 oder 15 Jahre alt und in der 9b, Ida und Karim sind Geschwister.
 languages: [de]
+tasks: { start: first }
 chapters: [im-zellkern, zellteilung]
