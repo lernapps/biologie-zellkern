@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 4 }
 ---
@@ -55,6 +55,12 @@ Lernende (Klasse 9-10) bauen ein DNA-Modell, wickeln es zum Chromosom auf und sc
 **Bilder (Liste im Checkpoint-Text):** Zwiebelwurzelspitze (Commons, CC BY-SA 4.0/CC0); Mitose-Schema Ali Zifan (CC BY-SA 4.0); Meiose-Schema (Rdbickel CC BY-SA 4.0, NIH gemeinfrei); Zellzyklus Kelvinsong (CC0); Karyotyp NHGRI (gemeinfrei). Lücken: DNA-Bau-Zeichnung, Chromosom-Bau-Zeichnung (nicht gefunden wegen Sperre), 3D: DNA-Doppelhelix (PDB/NIH 3D prüfen, sonst Fable), Chromosom (Fable).
 
 **Komponenten (Plan):** `MikroskopZoom` (aus #403, kopiert) als Zoom bis nm; `DnaBausatz` (Leiter bauen, Basen passen nur paarweise); `ChromosomPacken` (Faden auf Spule, Regler); `PhasenSchieber` (Stäbchen durch Mitose und Meiose, nebeneinander). Jede unter 20 kB gzip, mit Nojs-Form (Bilderfolge).
+
+**Prüfungen (Code-Phase, 2026-12-13):**
+- Musterseite: Lernenden-Check und Fachcheck (Funde: Begründung der Basenpaarung, Verdrillung, falscher Faktor „tausendmal kleiner“ bei cm zu mm, Kerngröße ohne Quelle, mehrere Übungen mit längster oder erstplatzierter richtiger Option, Karim-Übung trivial). Alles eingearbeitet; Fachprüfer danach nur über die Übungen, auch eingearbeitet (zwei-a ersetzt, Messung als Tabelle).
+- Ganze App: Lernenden-Check und Fachcheck. Fachfunde: Zytokinese bei Pflanzen (Zellplatte), X und Y nicht gleich groß und nur teilweise homolog, „Arme“ statt „Hälften“, fehlende Wörter Reduktions- und Äquationsteilung, Eizelle und Polkörper, Crossing-over nicht im Modell, unscharfe richtige Option bei „ohne kopieren“. Lernendenfunde: Figuren zu spät oder nie vorgestellt, Karten-ID auf den Wiederholungsseiten, Chromatid/Chromatide, Zwei-Chromatid-Chromosom nicht definiert, Karyotyp bei 360 px nicht lesbar, Aufgabennummer des Bausatzes, fehlende Ausblicke, mehrere triviale Übungen. Alles eingearbeitet außer: Selbsttests der Wiederholungsseiten bleiben leicht (Wiederholung, nicht zählend); der Lizenz-Hinweis der Runtime deckt auf 360 px einen Teil der Zoom-Leiste ab (Datei ist die gemeinsame von #414); `explainer-text-load` meldet 358 bis 482 Wörter in Übungen und Rückmeldungen (Hinweis, kein Fehler).
+- Skript über alle Übungen: genau eine richtige Option, Fehlwerte der Zahlaufgaben verschieden von der Antwort, Plätze der richtigen Option gleich verteilt (2/2/3/2), richtige Option nie die längste.
+- Ungeprüft: 3D auf echten Schul-Tablets; „Zellplatte bei Pflanzen“ und „Polkörper“ nur als Fachwissen, nicht mit geöffneter Quelle belegt; Fruchtfliege 8 Chromosomen nur als Fachwissen; Mikrofotos ohne Maßstab.
 
 ## Explore
 
@@ -221,10 +227,10 @@ page, which a link. -->
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -236,7 +242,7 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
