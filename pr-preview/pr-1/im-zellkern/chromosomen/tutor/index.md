@@ -111,11 +111,11 @@ Bild: Modell eines Chromosoms in X-Form. Zwei gleich geformte Chromatiden, ein b
 - Aufgabe: Ida sieht ein Chromosom in X-Form. Sie sagt: „Die beiden Arme sind ein homologes Paar, einer kommt vom Vater, einer von der Mutter.“ Was ist falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Arme sind zwei Chromatiden mit demselben DNA-Molekül in Kopie. Ein homologes Paar sind zwei getrennte Chromosomen. – Die zwei Hälften der X-Form sind durch Kopieren entstanden und gleich. Homologe Chromosomen sind zwei verschiedene Chromosomen.
-  - ✗ Die Arme gehören beide zum Vater, weil ein Chromosom nur von einem Elternteil stammt. – Ein Chromosom stammt von einem Elternteil, aber die beiden Arme sind keine zwei Chromosomen.
-  - ✗ Nichts, denn homologe Chromosomen hängen immer am Zentromer zusammen. – Homologe Chromosomen sind getrennt. Am Zentromer hängen Schwesterchromatiden zusammen.
-  - ✗ Die Arme haben verschiedene DNA, weil sie unterschiedlich lang sind. – Die Arme sind verschieden lang, aber das ist die Lage des Zentromers. Die Chromatiden haben dieselbe DNA.
-- Lösung: Die Arme sind zwei Chromatiden mit demselben DNA-Molekül in Kopie. Ein homologes Paar sind zwei getrennte Chromosomen.
+  - ✗ Die Arme gehören beide zum Vater, weil jedes Chromosom nur von einem Elternteil stammt. – Ein Chromosom stammt von einem Elternteil, aber die beiden Arme sind keine zwei Chromosomen.
+  - ✗ Nichts, denn homologe Chromosomen hängen immer am Zentromer zusammen und bilden die X-Form. – Homologe Chromosomen sind getrennt. Am Zentromer hängen Schwesterchromatiden zusammen.
+  - ✗ Die Arme haben verschiedene DNA, weil sie unterschiedlich lang aussehen und sich unterscheiden. – Die Arme sind verschieden lang wegen der Lage des Zentromers. Die Chromatiden haben dieselbe DNA.
+  - ✓ Die Arme sind zwei Kopien. Ein homologes Paar sind zwei getrennte Chromosomen. – Die zwei Hälften der X-Form sind durch Kopieren entstanden und gleich. Homologe Chromosomen sind zwei verschiedene Chromosomen.
+- Lösung: Die Arme sind zwei Kopien. Ein homologes Paar sind zwei getrennte Chromosomen.
 - Erklärung: Schwesterchromatiden sind Kopien. Homologe Chromosomen sind Partner mit der gleichen Aufgabe.
 - Link: [../?via=tutor#x-form-paar](../?via=tutor#x-form-paar)
 
@@ -124,11 +124,11 @@ Bild: Modell eines Chromosoms in X-Form. Zwei gleich geformte Chromatiden, ein b
 - Aufgabe: Bei einem Chromosom fehlt durch einen Fehler das Zentromer, es hat aber zwei Chromatiden. Was geht bei der Teilung der Zelle schief?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die beiden Chromatiden können nicht gezielt auseinandergezogen werden, es gibt keine Stelle zum Ziehen. – Am Zentromer greifen die Fasern an. Ohne es bekommt eine Tochterzelle zu viel oder zu wenig DNA.
-  - ✗ Die DNA wird nicht kopiert. – Das Kopieren passiert vorher und hängt nicht vom Zentromer ab.
-  - ✗ Das Chromosom wickelt sich nicht um Histone. – Das Aufwickeln um Histone hängt nicht vom Zentromer ab.
-  - ✗ Aus dem Chromatid entsteht ein homologes Chromosom. – Ein Chromatid wird beim Teilen zu einem Chromosom, nie zu einem homologen Partner.
-- Lösung: Die beiden Chromatiden können nicht gezielt auseinandergezogen werden, es gibt keine Stelle zum Ziehen.
+  - ✗ Die DNA wird nicht kopiert, weil das Zentromer das Kopieren der DNA steuert. – Das Kopieren passiert vorher und hängt nicht vom Zentromer ab.
+  - ✗ Das Chromosom wickelt sich nicht um Histone, weil dort die Eiweißspulen ansetzen. – Das Aufwickeln um Histone hängt nicht vom Zentromer ab.
+  - ✓ Die Chromatiden lassen sich nicht auseinanderziehen, es fehlt die Stelle zum Ziehen. – Am Zentromer greifen die Fasern an. Ohne es bekommt eine Tochterzelle zu viel oder zu wenig DNA.
+  - ✗ Aus dem Chromatid entsteht ein homologes Chromosom, weil es kein Zentromer mehr gibt. – Ein Chromatid wird beim Teilen zu einem Chromosom, nie zu einem homologen Partner.
+- Lösung: Die Chromatiden lassen sich nicht auseinanderziehen, es fehlt die Stelle zum Ziehen.
 - Erklärung: Das Zentromer hält die Chromatiden zusammen und ist der Angriffspunkt beim Ziehen.
 - Link: [../?via=tutor#ohne-zentromer](../?via=tutor#ohne-zentromer)
 

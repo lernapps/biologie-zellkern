@@ -21,6 +21,25 @@
       "competencies": [
         "chromosomen"
       ]
+    },
+    {
+      "path": "zellteilung/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "biologie/befruchtung"
+    },
+    {
+      "path": "zellteilung/mitose/",
+      "title": "Zellzyklus und Mitose",
+      "competencies": [
+        "mitose"
+      ]
+    },
+    {
+      "path": "zellteilung/meiose/",
+      "title": "Meiose",
+      "competencies": [
+        "meiose"
+      ]
     }
   ]
 }

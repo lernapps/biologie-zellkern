@@ -204,10 +204,10 @@ Nr. | strand | Lösung | F1 | F2 | F3 | F4
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Tarik hat recht, denn gleiche Anteile der Basen heißen gleiche Information. – Die Information steckt nicht in den Anteilen, sondern in der Reihenfolge der Basen.
-  - ✓ Die Information kann verschieden sein, denn sie steckt in der Reihenfolge der Basen. – Wie bei Buchstaben: Aus den gleichen Buchstaben entstehen verschiedene Wörter.
-  - ✗ Tarik hat nur recht, wenn beide Stücke dieselben Basenpaare enthalten. – Beide Stücke enthalten ohnehin A–T und G–C. Entscheidend ist die Reihenfolge.
-  - ✗ Die Information hängt von der Länge des Stücks ab, nicht von den Basen. – Die Länge allein sagt nichts über die Information, die Basenfolge schon.
-- Lösung: Die Information kann verschieden sein, denn sie steckt in der Reihenfolge der Basen.
+  - ✗ Tarik hat nur recht, wenn beide Stücke dieselben Basenpaare enthalten, also A–T und G–C. – Beide Stücke enthalten ohnehin A–T und G–C. Entscheidend ist die Reihenfolge.
+  - ✗ Die Information hängt von der Länge des Stücks ab, nicht von den Basen, die darin liegen. – Die Länge allein sagt nichts über die Information, die Basenfolge schon.
+  - ✓ Die Information kann verschieden sein: Sie steckt in der Reihenfolge der Basen. – Wie bei Buchstaben: Aus den gleichen Buchstaben entstehen verschiedene Wörter.
+- Lösung: Die Information kann verschieden sein: Sie steckt in der Reihenfolge der Basen.
 - Erklärung: Die Reihenfolge der Basen ist die Erbinformation.
 - Link: [../?via=tutor#gleiche-anteile](../?via=tutor#gleiche-anteile)
 
