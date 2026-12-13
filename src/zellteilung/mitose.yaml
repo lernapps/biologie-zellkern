@@ -31,7 +31,7 @@ blocks:
           - In der **Metaphase** ordnen sich die Chromosomen in der Mitte der Zelle an, in der Äquatorialebene. *Warum?* So liegt zu jeder Seite genau eine Chromatide jedes Chromosoms.
           - In der **Anaphase** ziehen die Spindelfasern die Schwesterchromatiden am Zentromer auseinander. Jede Chromatide ist jetzt ein eigenes Chromosom und wandert zu einem Pol der Zelle.
           - In der **Telophase** bilden sich um beide Gruppen neue Kernhüllen, die Chromosomen entspannen sich wieder.
-          - **Zytokinese: Die Zelle schnürt sich durch.** Es entstehen zwei **Tochterzellen**. Jede hat einen Kern mit allen Chromosomen. Sie sind **erbgleich**, weil jede Chromatide eine genaue Kopie ist.
+          - **Zytokinese: Die Zelle teilt sich in zwei.** Tierzellen schnüren sich durch, Pflanzenzellen bauen in der Mitte eine neue Zellwand ein. Es entstehen zwei **Tochterzellen**. Jede hat einen Kern mit allen Chromosomen. Sie sind **erbgleich**, weil jede Chromatide eine genaue Kopie ist.
           - Merk dir: **Die Mitose halbiert die Zahl der Chromosomen nicht.** Verdoppelt wird die DNA vorher in der S-Phase, nicht in der Mitose.
   - type: section
     id: modell
@@ -57,7 +57,7 @@ blocks:
             - "Die Chromosomen verdichten sich, die Kernhülle löst sich auf."
             - "Alle Chromosomen liegen in der Mitte der Zelle."
             - "Die Schwesterchromatiden werden getrennt und wandern zu den Polen."
-            - "Zwei neue Kerne bilden sich, die Zelle schnürt sich durch. Beide Tochterzellen haben vier Chromosomen."
+            - "Zwei neue Kerne bilden sich, die Zelle teilt sich in zwei. Beide Tochterzellen haben vier Chromosomen."
           sliderLabel: Phase der Mitose
           previousLabel: Zurück
           nextLabel: Weiter
@@ -85,7 +85,7 @@ blocks:
         id: phasen-bestimmen
         text: Bestimme die Phase der drei Zellen. Alle drei kommen aus demselben Präparat der Zwiebelwurzel. Eine Phase passt zu keiner Zelle.
         pairsFrom: material
-        distractors: [Telophase]
+        distractors: [Interphase]
         material:
           - type: labelled-figure
             image: images/phasen-drei.jpg
@@ -98,7 +98,7 @@ blocks:
             source: "https://commons.wikimedia.org/wiki/File:Mitosis_in_a_longitudinal_section_of_an_onion_root_tip_(Allium_cepa).jpg (Ausschnitte)"
             author: Norbert Nagel
             licence: CC-BY-SA-4.0
-        explanation: "Prophase: Chromosomen als Knäuel, keine Kernhülle. Metaphase: alle Chromosomen als Band in der Mitte. Anaphase: zwei Gruppen entfernen sich. Telophase wäre erst, wenn sich neue Kerne bilden."
+        explanation: "Prophase: Chromosomen als Knäuel, keine Kernhülle. Metaphase: alle Chromosomen als Band in der Mitte. Anaphase: zwei Gruppen entfernen sich. Interphase: runder Kern, keine Stäbchen."
       - type: number
         id: tochterzellen
         text: "Eine menschliche Hautzelle hat 46 Chromosomen und teilt sich durch Mitose. Wie viele Chromosomen hat jede der beiden Tochterzellen?"
@@ -115,12 +115,28 @@ blocks:
             }
         explanation: "Die Mutterzelle hat vor der Teilung 46 Chromosomen mit 92 Chromatiden. Jede Tochterzelle bekommt 46 Chromatiden, die zu 46 Chromosomen werden."
       - type: number
+        id: anaphase-zahl
+        text: "Eine menschliche Hautzelle mit 46 Chromosomen ist in der späten Anaphase. Die beiden Chromosomengruppen liegen an den Polen, die Zelle ist noch nicht durchgeteilt. Wie viele Chromosomen liegen in der Zelle insgesamt?"
+        answer: 92
+        tolerance: 0
+        mistakes:
+          - {
+              answer: 46,
+              message: "46 Chromosomen hat jede Tochterzelle später. Jetzt liegen noch beide Gruppen in einer Zelle, jede mit 46.",
+            }
+          - {
+              answer: 184,
+              message: "Du hast zweimal verdoppelt. Aus den 92 Chromatiden vor der Anaphase sind jetzt 92 Chromosomen geworden.",
+            }
+          - { answer: 23, message: "23 Chromosomen hat eine Keimzelle. Hier teilt sich eine Körperzelle." }
+        explanation: "In der Anaphase werden die 46 Zwei-Chromatid-Chromosomen getrennt. Jede der 92 Chromatiden ist nun ein eigenes Chromosom: 2 · 46 = 92."
+      - type: number
         id: zaehlen-anaphase
         text: "Wie viele Zellen des Ausschnitts haben ihre Chromosomen gerade in zwei getrennten Gruppen an den Enden der Zelle, in der Anaphase oder Telophase? Zähle Zellen, nicht Gruppen."
         material:
           - type: figure
             image: images/zwiebelwurzel-ausschnitt.jpg
-            alt: "Ausschnitt aus dem Mikrofoto einer Zwiebelwurzelspitze. Die meisten Zellen haben einen runden blauen Kern. Vier Zellen haben stattdessen zwei dunkle Gruppen von Stäbchen an ihren Enden, zwei davon links, zwei in der Mitte."
+            alt: "Ausschnitt aus dem Mikrofoto einer Zwiebelwurzelspitze. Die meisten Zellen haben einen runden blauen Kern. Einige Zellen haben stattdessen dunkle Stäbchen, in Gruppen oder als Knäuel."
             caption: "Ausschnitt aus der Zwiebelwurzelspitze."
             source: "https://commons.wikimedia.org/wiki/File:Mitosis_in_a_longitudinal_section_of_an_onion_root_tip_(Allium_cepa).jpg (Ausschnitt)"
             author: Norbert Nagel
@@ -151,7 +167,7 @@ blocks:
         id: ohne-kopieren
         text: "Bei einer Zelle fällt die S-Phase aus, die DNA wird nicht kopiert, die Zelle teilt sich aber trotzdem. Was ist die Folge?"
         options:
-          - text: "Die Tochterzellen bekommen zusammen nur so viel DNA wie die Mutterzelle."
+          - text: "Jede Tochterzelle bekommt nur etwa die Hälfte der nötigen DNA."
             correct: true
             info: "Ohne Kopie gibt es nur einen Satz Chromatiden, der auf zwei Zellen verteilt wird."
           - text: "Die Zelle teilt sich nicht, weil die Kernhülle ohne kopierte DNA nicht aufgeht."

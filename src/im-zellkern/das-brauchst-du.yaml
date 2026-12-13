@@ -11,16 +11,16 @@ blocks:
       Für dieses Kapitel brauchst du vor allem den **Zellkern**: eine Kugel mit eigener Hülle in der Zelle. In ihm
       liegt die Bauanleitung der Zelle, die Erbinformation. Das Kapitel zeigt, wie diese Anleitung gebaut ist.
   - type: self-test
-    question: "Lena sagt: „Die Erbinformation liegt im Zellplasma, dort passiert in der Zelle das meiste.“ Was stimmt?"
+    question: "Eine Forscherin entfernt einer Zelle den Zellkern. Zellmembran und Zellplasma bleiben. Was kann die Zelle auf Dauer nicht mehr?"
     options:
-      - text: Die Erbinformation liegt im Zellkern, nicht frei im Zellplasma.
+      - text: Neue Zellteile nach der Bauanleitung herstellen und sich teilen.
         correct: true
-        info: "Der Zellkern mit seiner Hülle enthält die Erbinformation."
-      - text: Lena hat recht, im Zellplasma liegt die Erbinformation.
+        info: "Die Bauanleitung liegt im Zellkern. Ohne sie kann die Zelle nichts Neues bauen und sich nicht teilen."
+      - text: Stoffe durch die Zellmembran aufnehmen.
         correct: false
-        info: "Im Zellplasma laufen viele Vorgänge ab, die Erbinformation liegt aber im Zellkern."
-      - text: Die Erbinformation liegt in der Zellwand.
+        info: "Die Zellmembran bleibt, die Zelle nimmt Stoffe zunächst weiter auf."
+      - text: Wasser im Zellplasma halten.
         correct: false
-        info: "Die Zellwand stützt die Zelle von außen."
-    right: Genau, die Erbinformation liegt im Zellkern.
-    wrong: "Schau noch einmal in die Wiederholung: Die Erbinformation liegt im Zellkern."
+        info: "Das Zellplasma bleibt bestehen und hält Wasser."
+    right: Genau, ohne Zellkern fehlt die Bauanleitung.
+    wrong: "Schau noch einmal in die Wiederholung: Im Zellkern liegt die Bauanleitung."
