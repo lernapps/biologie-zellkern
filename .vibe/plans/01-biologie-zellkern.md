@@ -211,8 +211,9 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Zoom-Leiste nm von #414 übernehmen (Herkunft nennen). Kerndurchmesser mit geöffneter Quelle belegen. Basenpaare im Modell als eine Gruppe ausblendbar (Rückgrat bleibt). Rückmeldungen auf einen Grund je Option kürzen. Fachprüfer vorab nur über die Übungen dieser Seite. Vorschau-PR darf jetzt angelegt werden.
 - [ ] Seite chromosomen: ChromosomPacken, Karyotyp (normal), 3D-Chromosom, Übungen zu Chromatid und homologen Chromosomen
 - [ ] Kapitel zellteilung: Recap-Seite (befruchtung, chromosomen) und Seite mitose: Zellzyklus, PhasenSchieber, Mikrofoto-Satz Zwiebelwurzel, geführte Zählaufgabe
 - [ ] Seite meiose: PhasenSchieber Mitose und Meiose nebeneinander, Neukombination, Crossing-over, Fall Klasse 9b, Übungen

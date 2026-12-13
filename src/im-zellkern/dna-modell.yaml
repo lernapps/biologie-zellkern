@@ -11,12 +11,12 @@ blocks:
         text: |
           Nach dieser Seite kannst du mit einem Modell erklären, wie die Erbinformation in der DNA gespeichert ist. Die Klasse 9b von Herrn Okafor baut dazu ein DNA-Modell. Du baust mit.
 
-          Der **Zellkern** ist eine Kugel von etwa 5 µm bis 10 µm Durchmesser. In ihm liegt die Bauanleitung der Zelle. Sie ist ein Faden, der nur etwa 2 nm dick ist. Ein Nanometer (nm) ist ein Tausendstel Mikrometer. Das Lichtmikroskop zeigt das nicht mehr, darum nutzt man Modelle.
+          Der **Zellkern** ist eine Kugel von meist 5 µm bis 16 µm Durchmesser. In ihm liegt die Bauanleitung der Zelle. Sie ist ein Faden, der nur etwa 2 nm dick ist. Ein Nanometer (nm) ist ein Tausendstel Mikrometer. Das Lichtmikroskop zeigt das nicht mehr, darum nutzt man Modelle.
       - type: figure
         image: images/zoom-leiste-nm.svg
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange, blass), Millimeter (blau, blass), Mikrometer (violett, blass) und Nanometer (grün, hervorgehoben, mit Zeiger darüber)."
         caption: "Die Größenleiste von links nach rechts: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hier liegt der Zellkern) und Nanometer (grün). Der Zeiger zeigt auf nm: So fein ist die Breite der DNA. Von Millimeter zu Mikrometer und von Mikrometer zu Nanometer wird es jeweils tausendmal kleiner."
-        source: eigene Zeichnung
+        source: "eigene Zeichnung, abgeleitet von zoom-leiste-um.svg aus biologie-zelle (#403); die Datei kommt aus biologie-immunsystem (#414), damit alle Apps dieselbe haben"
         author: Oliver Jägle
         licence: CC-BY-SA-4.0
   - type: section
@@ -46,18 +46,18 @@ blocks:
     title: Das Modell drehen
     blocks:
       - type: text
-        text: "Lade das Modell und dreh es. Suche ein Basenpaar mit orangem und blauem Plättchen (A–T) und eines mit grünem und violettem Plättchen (G–C). Zähle die Stege dazwischen. Beide Stränge liegen an den Rändern."
+        text: "Lade das Modell und dreh es. Suche ein Basenpaar mit orangem und blauem Plättchen (A–T) und eines mit grünem und violettem Plättchen (G–C). Zähle die Stege dazwischen. Blende die Basenpaare aus: Dann bleiben nur die beiden Stränge."
       - type: labelled-figure
         image: images/dna-3d-poster.jpg
         model: models/dna-doppelhelix.glb
-        alt: "Modell einer DNA-Doppelhelix, die Achse steht senkrecht. Zwei graue Stränge winden sich umeinander, dazwischen liegen zehn Basenpaare aus farbigen Plättchen. Marken: 1 Strang, 2 zweiter Strang, 3 ein Basenpaar A-T, 4 ein Basenpaar G-C."
+        alt: "Modell einer DNA-Doppelhelix, die Achse steht senkrecht. Zwei graue Stränge winden sich umeinander, dazwischen liegen zehn Basenpaare aus farbigen Plättchen. Marken: 1 Strang 1, 2 Strang 2, 3 alle Basenpaare, 4 ein einzelnes Basenpaar G-C."
         caption: "Modell der Doppelhelix mit zehn Basenpaaren. Lade das Modell, dann kannst du es drehen. Orange ist A, blau T, grün G und violett C."
         legend: true
         labels:
           - { marker: "1", x: 68.4, y: 50.5, node: Strang_1, text: Strang 1 }
           - { marker: "2", x: 32.4, y: 43.8, node: Strang_2, text: Strang 2 }
-          - { marker: "3", x: 51.4, y: 82.1, node: Basenpaar_1, text: "Unterstes Basenpaar (A–T)" }
-          - { marker: "4", x: 49.7, y: 68.1, node: Basenpaar_3, text: "Drittes Basenpaar von unten (G–C)" }
+          - { marker: "3", x: 51.4, y: 82.1, node: Basenpaare, text: "Alle Basenpaare" }
+          - { marker: "4", x: 49.7, y: 68.1, node: Basenpaar_3, text: "Ein Basenpaar (G–C)" }
         source: "eigenes 3D-Modell (src/models/dna-doppelhelix.glb), Poster vorgerendert"
         author: Oliver Jägle
         licence: CC-BY-SA-4.0
@@ -119,14 +119,14 @@ blocks:
             info: "G und C sind ein Paar. Platz 1 ist in Ordnung."
           - text: "Platz 3: T und C sind beide klein, dort bleibt eine Lücke."
             correct: true
-            info: "Zu T gehört A. Zwei kleine Basen füllen den Platz zwischen den Strängen nicht aus."
+            info: "Zu T gehört A. Zwei kleine Basen lassen eine Lücke."
           - text: "Platz 5: C und G passen nicht zusammen."
             correct: false
             info: "C und G sind ein Paar. Auch Platz 5 ist in Ordnung."
           - text: "Es gibt keinen Fehler, denn ein Gegenstrang darf andere Buchstaben haben."
             correct: false
             info: "Andere Buchstaben allein genügen nicht. Jede Base hat genau einen Partner."
-        explanation: "Richtig wäre CTAAGT. Nur an Platz 3 steht der falsche Partner."
+        explanation: "Richtig wäre CTAAGT."
       - type: single-choice
         id: zwei-a
         text: "Karim zeichnet eine unbekannte Base: ein kurzes Plättchen mit zwei Kerben. Welche Base braucht er als Partner im Gegenstrang?"
@@ -136,38 +136,38 @@ blocks:
             info: "A hat nur einen Zapfen. Zwei Kerben brauchen zwei Zapfen."
           - text: G, das lange Plättchen mit zwei Zapfen
             correct: true
-            info: "Die unbekannte Base ist C. Zu C gehört G: groß und klein, zwei Zapfen in zwei Kerben."
+            info: "Die unbekannte Base ist C, ihr Partner ist G."
           - text: T, das kurze Plättchen mit einer Kerbe
             correct: false
             info: "T ist kurz. Zwei kurze Plättchen ließen eine Lücke zwischen den Strängen."
           - text: C, das kurze Plättchen mit zwei Kerben
             correct: false
             info: "Zwei Kerben greifen nicht ineinander. Es braucht Zapfen als Gegenstück."
-        explanation: "Eine kurze Base mit zwei Kerben ist C. Ihr Partner ist die lange Base mit zwei Zapfen, G."
+        explanation: "Kurz mit zwei Kerben ist C, ihr Partner ist G."
       - type: single-choice
         id: kopie-erklaeren
         text: "Vor einer Zellteilung färbt ein Forscher die beiden Stränge einer Doppelhelix rot, sie gelten als alt. Dann kopiert die Zelle die DNA, und es entstehen zwei Doppelhelices. Was findet er in den beiden neuen Doppelhelices?"
         options:
           - text: "Eine Doppelhelix hat zwei rote Stränge, die andere keinen."
             correct: false
-            info: "So würde die Zelle die alte Doppelhelix unverändert lassen und eine ganz neue bauen. Beim Kopieren trennen sich aber die Stränge, und jeder bekommt einen neuen Partner."
+            info: "Beim Kopieren trennen sich die Stränge, und jeder bekommt einen neuen Partner."
           - text: "Jede der beiden Doppelhelices hat einen roten und einen neuen Strang."
             correct: true
-            info: "Jeder alte Strang dient als Vorlage und bekommt einen neu gebauten Gegenstrang."
+            info: "Jeder alte Strang bekommt einen neu gebauten Gegenstrang."
           - text: "Keine hat rote Stränge, denn die alten werden beim Kopieren abgebaut."
             correct: false
-            info: "Die alten Stränge werden nicht abgebaut: Sie bleiben als Vorlage in den neuen Doppelsträngen erhalten."
+            info: "Die alten Stränge bleiben als Vorlage erhalten."
           - text: "Jede hat zwei rote Stränge, weil die Zelle auch den Gegenstrang rot weitergibt."
             correct: false
-            info: "Es gibt nur zwei alte Stränge. Zwei Doppelhelices mit je zwei roten Strängen bräuchten vier."
-        explanation: "Jeder alte Strang bestimmt seinen Gegenstrang. Darum besteht jede neue Doppelhelix aus einem alten und einem neuen Strang."
+            info: "Es gibt nur zwei alte Stränge, vier wären nötig."
+        explanation: "Jeder alte Strang bestimmt seinen Gegenstrang."
       - type: single-choice
         id: messung-pruefen
         text: "Mia misst in zwei Proben von Doppelstrang-DNA aus Zellkernen die Anteile der Basen. Probe X: 21 % A und 29 % G. Probe Y: 30 % A und 20 % T. Bei einer Probe ist ein Messfehler sicher. Welche Aussage stimmt?"
         options:
           - text: "Bei Probe Y: In Doppelstrang-DNA müssten A und T gleich viele sein."
             correct: true
-            info: "A paart nur mit T, darum gibt es genau so viele A wie T. 30 % und 20 % passen nicht zusammen."
+            info: "30 % A und 20 % T passen nicht: A paart nur mit T."
           - text: "Bei Probe X: G müsste genau so viel sein wie A."
             correct: false
             info: "A paart mit T, nicht mit G. G und C sind dagegen gleich viele, das kann man hier nicht prüfen."
@@ -176,5 +176,5 @@ blocks:
             info: "A und G sind verschiedene Paare, ihre Anteile dürfen verschieden sein."
           - text: "Bei Probe X, weil dort G mehr ist als A. In einer Doppelhelix sind alle Basen gleich häufig."
             correct: false
-            info: "Alle vier Basen müssen nicht gleich häufig sein. Gleich viele sind nur die Partner: A und T, G und C."
-        explanation: "Aus der Paarung folgt: A gleich T und G gleich C. Probe Y verletzt das."
+            info: "Gleich häufig sind nur Partner: A und T, G und C."
+        explanation: "Probe Y verletzt: A gleich T."
