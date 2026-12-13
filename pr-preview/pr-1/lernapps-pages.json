@@ -14,6 +14,13 @@
       "competencies": [
         "dna-modell"
       ]
+    },
+    {
+      "path": "im-zellkern/chromosomen/",
+      "title": "Der Bau der Chromosomen",
+      "competencies": [
+        "chromosomen"
+      ]
     }
   ]
 }

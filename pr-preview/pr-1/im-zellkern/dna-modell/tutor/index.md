@@ -57,7 +57,7 @@ Bild: Zeichnung einer DNA-Leiter, gerade gezogen: links und rechts je ein grauer
 
 - **Zucker-Phosphat-Strang: zwei lange Ketten außen.** Zucker (Fünfecke im Bild) und Phosphat (Kugeln) wechseln sich ab wie die Glieder einer Kette. Die Kette trägt die Basen in fester Reihe. *Warum so?* Die Glieder sind fest verbunden, darum bricht der Strang nicht leicht. Die Basen hängen innen und sind geschützt.
 - **Basen: vier Sorten, A, T, G und C, nach innen gerichtet.** Sie sind die Buchstaben der Anleitung. Die Reihenfolge der Basen ist die Erbinformation. *Warum so?* Aus vier Buchstaben lassen sich in langer Reihe unvorstellbar viele Texte schreiben.
-- **Basenpaar: zwei Basen gegenüber, die zusammen passen.** A passt nur zu T, G passt nur zu C. A und G sind große Basen, T und C kleine. Ein großes und ein kleines füllen genau den Platz zwischen den Strängen. Zwei große wären zu breit, zwei kleine ließen eine Lücke. Außerdem haben die Partner Zapfen und Kerben, die nur bei diesem Paar ineinander greifen: A hat einen Zapfen und T eine Kerbe, G hat zwei Zapfen und C zwei Kerben. Zwischen den Partnern liegen Verbindungen, bei A–T zwei, bei G–C drei. Darum passt A nicht zu C, obwohl beide zusammen die richtige Größe hätten. *Folge:* Im Doppelstrang gibt es so viele A wie T und so viele G wie C.
+- **Basenpaar: zwei Basen gegenüber, die zusammen passen.** A passt nur zu T, G passt nur zu C. A und G sind große Basen, im Modell lange Plättchen, T und C kleine, im Modell kurze. Ein großes und ein kleines füllen genau den Platz zwischen den Strängen. Zwei große wären zu breit, zwei kleine ließen eine Lücke. Im Modell zeigen Zapfen und Kerben, dass nur dieses Paar ineinander greift: A hat einen Zapfen und T eine Kerbe, G hat zwei Zapfen und C zwei Kerben. In der echten DNA halten Verbindungen die Partner zusammen, bei A–T zwei und bei G–C drei. Darum passt A nicht zu C, obwohl beide zusammen die richtige Größe hätten. *Folge:* Im Doppelstrang gibt es so viele A wie T und so viele G wie C.
 - **Doppelhelix: die Leiter ist wie eine Schraube verdreht.** *Warum so?* Die Basen liegen innen wie ein Stapel Münzen übereinander und sind vom Wasser der Zelle abgeschirmt. Das macht die Leiter stabil.
 - **Kopieren: Jeder Strang bestimmt seinen Gegenstrang.** *Warum?* Jede Base hat nur einen Partner, darum ist zu einem Strang der zweite festgelegt. Bevor sich eine Zelle teilt, trennen sich die Stränge, und an jeden wird ein neuer Gegenstrang gebaut. So entstehen zwei gleiche Doppelstränge, je mit einem alten und einem neuen Strang.
 
@@ -81,7 +81,7 @@ Bild: Modell einer DNA-Doppelhelix, die Achse steht senkrecht. Zwei graue Strän
 
 - Aufgabe `fehler-finden` (unten)
 
-- Aufgabe `zwei-a` (unten)
+- Aufgabe `gleiche-anteile` (unten)
 
 - Aufgabe `kopie-erklaeren` (unten)
 
@@ -181,7 +181,8 @@ Nr. | strand | Lösung | F1 | F2 | F3 | F4
 - Typische Fehler und was die App sagt:
   - 28: Das ist der Anteil von A, und von T. G ist ein anderes Paar: G gehört zu C.
   - 44: G und C zusammen. Gefragt ist nur G.
-  - 72: So viel sind nicht A. Dazu gehört auch T.
+  - 72: 72 % sind alle Basen außer A. Dazu gehört auch T.
+  - 36: Du hast 72 % durch 2 geteilt. Dabei hast du vergessen, dass auch T zu diesen 72 % gehört.
 - Link: [../?via=tutor#anteil-g](../?via=tutor#anteil-g)
 
 ### Aufgabe fehler-finden
@@ -197,41 +198,40 @@ Nr. | strand | Lösung | F1 | F2 | F3 | F4
 - Erklärung: Richtig wäre CTAAGT.
 - Link: [../?via=tutor#fehler-finden](../?via=tutor#fehler-finden)
 
-### Aufgabe zwei-a
+### Aufgabe gleiche-anteile
 
-- Aufgabe: Karim zeichnet eine unbekannte Base: ein kurzes Plättchen mit zwei Kerben. Welche Base braucht er als Partner im Gegenstrang?
+- Aufgabe: Zwei DNA-Stücke gleicher Länge haben beide je 25 % A, T, G und C. Tarik sagt: „Dann tragen sie dieselbe Erbinformation.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ A, das lange Plättchen mit einem Zapfen – A hat nur einen Zapfen. Zwei Kerben brauchen zwei Zapfen.
-  - ✓ G, das lange Plättchen mit zwei Zapfen – Die unbekannte Base ist C, ihr Partner ist G.
-  - ✗ T, das kurze Plättchen mit einer Kerbe – T ist kurz. Zwei kurze Plättchen ließen eine Lücke zwischen den Strängen.
-  - ✗ C, das kurze Plättchen mit zwei Kerben – Zwei Kerben greifen nicht ineinander. Es braucht Zapfen als Gegenstück.
-- Lösung: G, das lange Plättchen mit zwei Zapfen
-- Erklärung: Kurz mit zwei Kerben ist C, ihr Partner ist G.
-- Link: [../?via=tutor#zwei-a](../?via=tutor#zwei-a)
+  - ✗ Tarik hat recht, denn gleiche Anteile der Basen heißen gleiche Information. – Die Information steckt nicht in den Anteilen, sondern in der Reihenfolge der Basen.
+  - ✓ Die Information kann verschieden sein, denn sie steckt in der Reihenfolge der Basen. – Wie bei Buchstaben: Aus den gleichen Buchstaben entstehen verschiedene Wörter.
+  - ✗ Tarik hat nur recht, wenn beide Stücke dieselben Basenpaare enthalten. – Beide Stücke enthalten ohnehin A–T und G–C. Entscheidend ist die Reihenfolge.
+  - ✗ Die Information hängt von der Länge des Stücks ab, nicht von den Basen. – Die Länge allein sagt nichts über die Information, die Basenfolge schon.
+- Lösung: Die Information kann verschieden sein, denn sie steckt in der Reihenfolge der Basen.
+- Erklärung: Die Reihenfolge der Basen ist die Erbinformation.
+- Link: [../?via=tutor#gleiche-anteile](../?via=tutor#gleiche-anteile)
 
 ### Aufgabe kopie-erklaeren
 
-- Aufgabe: Vor einer Zellteilung färbt ein Forscher die beiden Stränge einer Doppelhelix rot, sie gelten als alt. Dann kopiert die Zelle die DNA, und es entstehen zwei Doppelhelices. Was findet er in den beiden neuen Doppelhelices?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Eine Doppelhelix hat zwei rote Stränge, die andere keinen. – Beim Kopieren trennen sich die Stränge, und jeder bekommt einen neuen Partner.
-  - ✓ Jede der beiden Doppelhelices hat einen roten und einen neuen Strang. – Jeder alte Strang bekommt einen neu gebauten Gegenstrang.
-  - ✗ Keine hat rote Stränge, denn die alten werden beim Kopieren abgebaut. – Die alten Stränge bleiben als Vorlage erhalten.
-  - ✗ Jede hat zwei rote Stränge, weil die Zelle auch den Gegenstrang rot weitergibt. – Es gibt nur zwei alte Stränge, vier wären nötig.
-- Lösung: Jede der beiden Doppelhelices hat einen roten und einen neuen Strang.
-- Erklärung: Jeder alte Strang bestimmt seinen Gegenstrang.
+- Aufgabe: Ein Forscher färbt die beiden Stränge einer Doppelhelix rot, sie gelten als alt. Die Zelle kopiert die DNA zweimal hintereinander, aus einer Doppelhelix werden erst zwei, dann vier. Wie viele der vier Doppelhelices enthalten noch einen roten Strang?
+- Antwortformat: eine Zahl eintippen
+- Lösung: 2
+- Erklärung: Bei jeder Kopie bekommt jeder Strang einen neuen Partner. Die zwei roten Stränge bleiben erhalten und liegen in zwei verschiedenen Doppelhelices.
+- Typische Fehler und was die App sagt:
+  - 4: Jeder alte Strang bleibt nur in einer Doppelhelix. Er wird nicht weitergegeben an alle.
+  - 1: Es gibt zwei alte Stränge. Jeder liegt in einer eigenen Doppelhelix.
+  - 0: Die alten Stränge werden nicht abgebaut. Sie bleiben als Vorlage erhalten.
 - Link: [../?via=tutor#kopie-erklaeren](../?via=tutor#kopie-erklaeren)
 
 ### Aufgabe messung-pruefen
 
-- Aufgabe: Mia misst in zwei Proben von Doppelstrang-DNA aus Zellkernen die Anteile der Basen. Probe X: 21 % A und 29 % G. Probe Y: 30 % A und 20 % T. Bei einer Probe ist ein Messfehler sicher. Welche Aussage stimmt?
+- Aufgabe: Mia misst in einer Probe Doppelstrang-DNA aus einem Zellkern: 25 % A, 25 % T, 30 % G und 20 % C. Die vier Werte ergeben 100 %. Sie vermutet einen Messfehler. Warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bei Probe Y: In Doppelstrang-DNA müssten A und T gleich viele sein. – 30 % A und 20 % T passen nicht: A paart nur mit T.
-  - ✗ Bei Probe X: G müsste genau so viel sein wie A. – A paart mit T, nicht mit G. G und C sind dagegen gleich viele, das kann man hier nicht prüfen.
-  - ✗ Bei beiden Proben, denn die Anteile von A und G müssten gleich sein. – A und G sind verschiedene Paare, ihre Anteile dürfen verschieden sein.
-  - ✗ Bei Probe X, weil dort G mehr ist als A. In einer Doppelhelix sind alle Basen gleich häufig. – Gleich häufig sind nur Partner: A und T, G und C.
-- Lösung: Bei Probe Y: In Doppelstrang-DNA müssten A und T gleich viele sein.
-- Erklärung: Probe Y verletzt: A gleich T.
+  - ✓ Die Anteile von G und C sind verschieden, obwohl beide Partner sind. – Jedes G hat ein C als Partner, darum müssten beide gleich viel Prozent haben.
+  - ✗ Die Anteile von A und T sind gleich. Das ist bei einer Doppelhelix nie der Fall. – A paart mit T, darum sind beide gleich viele. Das ist gerade richtig.
+  - ✗ Die vier Werte ergeben zusammen nicht 100 %. – 25 + 25 + 30 + 20 ergibt 100. Die Summe stimmt, der Fehler liegt woanders.
+  - ✗ Es gibt keinen Fehler, weil die Anteile frei gewählt sein können. – Die Anteile sind nicht frei: Partner kommen gleich oft vor.
+- Lösung: Die Anteile von G und C sind verschieden, obwohl beide Partner sind.
+- Erklärung: G und C müssten gleich viel sein.
 - Link: [../?via=tutor#messung-pruefen](../?via=tutor#messung-pruefen)
