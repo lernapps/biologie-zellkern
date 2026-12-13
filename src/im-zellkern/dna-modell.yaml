@@ -15,7 +15,7 @@ blocks:
       - type: figure
         image: images/zoom-leiste-nm.svg
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange, blass), Millimeter (blau, blass), Mikrometer (violett, blass) und Nanometer (grün, hervorgehoben, mit Zeiger darüber)."
-        caption: "Die Größenleiste. Der Zeiger steht jetzt auf nm: so klein ist die Breite der DNA. Von Millimeter zu Mikrometer und von Mikrometer zu Nanometer wird es jeweils tausendmal kleiner."
+        caption: "Die Größenleiste von links nach rechts: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hier liegt der Zellkern) und Nanometer (grün). Der Zeiger zeigt auf nm: So fein ist die Breite der DNA. Von Millimeter zu Mikrometer und von Mikrometer zu Nanometer wird es jeweils tausendmal kleiner."
         source: eigene Zeichnung
         author: Oliver Jägle
         licence: CC-BY-SA-4.0
@@ -25,34 +25,28 @@ blocks:
     blocks:
       - type: text
         text: |
-          DNA ist die Abkürzung für Desoxyribonukleinsäure. Stell sie dir als verdrehte Strickleiter vor. Das Bild zeigt sie gerade gezogen.
+          DNA ist die Abkürzung für Desoxyribonukleinsäure. Stell sie dir als verdrehte Strickleiter vor. Das Bild zeigt sie gerade gezogen, die Farben stehen unter dem Bild.
       - type: figure
         image: images/dna-leiter.svg
         alt: "Zeichnung einer DNA-Leiter, gerade gezogen: links und rechts je ein grauer Strang aus Kugeln (Phosphat) und Fünfecken (Zucker), dazwischen sechs Sprossen aus je zwei farbigen Plättchen. Orange und blau sowie grün und violett greifen ineinander."
-        caption: "Die DNA als gerade Leiter: zwei Stränge außen, Basenpaare als Sprossen."
+        caption: "Die DNA als gerade Leiter: zwei Stränge außen, Basenpaare als Sprossen. Die Farben der Basen: orange A, blau T, grün G, violett C. Fünfecke sind Zucker, Kugeln Phosphat."
         source: eigene Zeichnung
         author: Oliver Jägle
         licence: CC-BY-SA-4.0
+      # reading-text
       - type: text
         text: |
-          - **Zucker-Phosphat-Strang: zwei lange Ketten außen.** Zucker und Phosphat wechseln sich ab wie die Glieder einer Kette. Die Kette trägt die Basen in fester Reihe. *Warum so?* Die Glieder sind fest verbunden, darum bricht der Strang nicht leicht. Die Basen hängen innen und sind geschützt.
+          - **Zucker-Phosphat-Strang: zwei lange Ketten außen.** Zucker (Fünfecke im Bild) und Phosphat (Kugeln) wechseln sich ab wie die Glieder einer Kette. Die Kette trägt die Basen in fester Reihe. *Warum so?* Die Glieder sind fest verbunden, darum bricht der Strang nicht leicht. Die Basen hängen innen und sind geschützt.
           - **Basen: vier Sorten, A, T, G und C, nach innen gerichtet.** Sie sind die Buchstaben der Anleitung. Die Reihenfolge der Basen ist die Erbinformation. *Warum so?* Aus vier Buchstaben lassen sich in langer Reihe unvorstellbar viele Texte schreiben.
-          - **Basenpaar: zwei Basen gegenüber, die zusammen passen.** A passt nur zu T, G passt nur zu C. A und G sind große Basen, T und C kleine. Ein großes und ein kleines füllen genau den Platz zwischen den Strängen. Zwei große wären zu breit, zwei kleine ließen eine Lücke. Außerdem haben die Partner Zapfen und Kerben, die nur bei diesem Paar ineinander greifen: A–T mit zwei, G–C mit drei Verbindungen. Darum passt A nicht zu C, obwohl beide zusammen die richtige Größe hätten. *Folge:* Im Doppelstrang gibt es so viele A wie T und so viele G wie C.
+          - **Basenpaar: zwei Basen gegenüber, die zusammen passen.** A passt nur zu T, G passt nur zu C. A und G sind große Basen, T und C kleine. Ein großes und ein kleines füllen genau den Platz zwischen den Strängen. Zwei große wären zu breit, zwei kleine ließen eine Lücke. Außerdem haben die Partner Zapfen und Kerben, die nur bei diesem Paar ineinander greifen: A hat einen Zapfen und T eine Kerbe, G hat zwei Zapfen und C zwei Kerben. Zwischen den Partnern liegen Verbindungen, bei A–T zwei, bei G–C drei. Darum passt A nicht zu C, obwohl beide zusammen die richtige Größe hätten. *Folge:* Im Doppelstrang gibt es so viele A wie T und so viele G wie C.
           - **Doppelhelix: die Leiter ist wie eine Schraube verdreht.** *Warum so?* Die Basen liegen innen wie ein Stapel Münzen übereinander und sind vom Wasser der Zelle abgeschirmt. Das macht die Leiter stabil.
-          - **Kopieren: Jeder Strang bestimmt seinen Gegenstrang.** *Warum?* Jede Base hat nur einen Partner, darum ist zu einem Strang der zweite festgelegt. Vor einer Zellteilung trennen sich die Stränge, und an jeden wird ein neuer Gegenstrang gebaut. So entstehen zwei gleiche Doppelstränge, je mit einem alten und einem neuen Strang.
-      - type: definition
-        term: DNA
-        explanation: Das Molekül, in dem die Erbinformation steht. Es besteht aus zwei Strängen, die zur Doppelhelix verdreht sind.
-      - type: definition
-        term: Basenpaar
-        explanation: Zwei Basen, die sich gegenüberliegen und zusammenpassen, A mit T und G mit C. Die Basenpaare sind die Sprossen der Leiter.
-      - type: definition
-        term: Doppelhelix
-        explanation: Die verdrehte Form der DNA, zwei Stränge, die sich wie bei einer Schraube umeinander winden.
+          - **Kopieren: Jeder Strang bestimmt seinen Gegenstrang.** *Warum?* Jede Base hat nur einen Partner, darum ist zu einem Strang der zweite festgelegt. Bevor sich eine Zelle teilt, trennen sich die Stränge, und an jeden wird ein neuer Gegenstrang gebaut. So entstehen zwei gleiche Doppelstränge, je mit einem alten und einem neuen Strang.
   - type: section
     id: modell
     title: Das Modell drehen
     blocks:
+      - type: text
+        text: "Lade das Modell und dreh es. Suche ein Basenpaar mit orangem und blauem Plättchen (A–T) und eines mit grünem und violettem Plättchen (G–C). Zähle die Stege dazwischen. Beide Stränge liegen an den Rändern."
       - type: labelled-figure
         image: images/dna-3d-poster.jpg
         model: models/dna-doppelhelix.glb
@@ -62,11 +56,20 @@ blocks:
         labels:
           - { marker: "1", x: 68.4, y: 50.5, node: Strang_1, text: Strang 1 }
           - { marker: "2", x: 32.4, y: 43.8, node: Strang_2, text: Strang 2 }
-          - { marker: "3", x: 51.4, y: 82.1, node: Basenpaar_1, text: "Basenpaar A-T" }
-          - { marker: "4", x: 49.7, y: 68.1, node: Basenpaar_3, text: "Basenpaar G-C" }
+          - { marker: "3", x: 51.4, y: 82.1, node: Basenpaar_1, text: "Unterstes Basenpaar (A–T)" }
+          - { marker: "4", x: 49.7, y: 68.1, node: Basenpaar_3, text: "Drittes Basenpaar von unten (G–C)" }
         source: "eigenes 3D-Modell (src/models/dna-doppelhelix.glb), Poster vorgerendert"
         author: Oliver Jägle
         licence: CC-BY-SA-4.0
+      - type: definition
+        term: DNA
+        explanation: Das Molekül, in dem die Erbinformation steht. Es besteht aus zwei Strängen, die zur Doppelhelix verdreht sind.
+      - type: definition
+        term: Basenpaar
+        explanation: Zwei Basen, die sich gegenüberliegen und zusammenpassen, A mit T und G mit C. Die Basenpaare sind die Sprossen der Leiter.
+      - type: definition
+        term: Doppelhelix
+        explanation: Die verdrehte Form der DNA, zwei Stränge, die sich wie bei einer Schraube umeinander winden.
   - type: section
     id: uebung
     title: Übung
@@ -80,8 +83,9 @@ blocks:
           choose: "Base {base} an Platz {n}"
           joinLabel: Zusammenstecken
           separateLabel: Auseinandernehmen
+          resetLabel: Alle Basen wieder entfernen
           allFit: Alle Teile greifen ineinander.
-          someGap: "An {n} Platz oder Plätzen bleibt eine Lücke: Die Teile passen nicht zusammen."
+          someGap: "Es gibt noch Lücken: Nicht alle Teile greifen ineinander."
           someEmpty: Es fehlt noch an mindestens einem Platz eine Base.
           shapes: [Platte mit einem Haken, Platte mit einer Kerbe, Platte mit zwei Haken, Platte mit zwei Kerben]
           mistakes:
@@ -125,24 +129,24 @@ blocks:
         explanation: "Richtig wäre CTAAGT. Nur an Platz 3 steht der falsche Partner."
       - type: single-choice
         id: zwei-a
-        text: "Karim steckt in seinem Modell ein A gegenüber von C ein. Beide Teile haben zusammen genau die Größe, die zwischen die Stränge passt. Er sagt: „Das passt.“ Was stimmt daran nicht?"
+        text: "Karim zeichnet eine unbekannte Base: ein kurzes Plättchen mit zwei Kerben. Welche Base braucht er als Partner im Gegenstrang?"
         options:
-          - text: "Die Größe stimmt, aber Zapfen und Kerben greifen nur bei A mit T und G mit C ineinander."
+          - text: A, das lange Plättchen mit einem Zapfen
+            correct: false
+            info: "A hat nur einen Zapfen. Zwei Kerben brauchen zwei Zapfen."
+          - text: G, das lange Plättchen mit zwei Zapfen
             correct: true
-            info: "Die Größe ist nur die halbe Regel. Dazu müssen die Verbindungsstellen der beiden Basen zueinander passen."
-          - text: "A ist zu groß, es passt nur zu einem anderen großen Teil."
+            info: "Die unbekannte Base ist C. Zu C gehört G: groß und klein, zwei Zapfen in zwei Kerben."
+          - text: T, das kurze Plättchen mit einer Kerbe
             correct: false
-            info: "Zwei große Basen wären zusammen zu breit. A braucht ein kleines Gegenstück."
-          - text: "C darf nur am Anfang des Strangs stehen, nicht in der Mitte."
+            info: "T ist kurz. Zwei kurze Plättchen ließen eine Lücke zwischen den Strängen."
+          - text: C, das kurze Plättchen mit zwei Kerben
             correct: false
-            info: "Jede Base kann an jedem Platz stehen. Entscheidend ist ihr Partner."
-          - text: "Nichts, denn Basen gleicher Größe lassen sich beliebig mischen."
-            correct: false
-            info: "Es kommt nicht nur auf die Größe an, sondern auch auf die Form der Verbindungsstellen."
-        explanation: "Das Paar muss in Größe und Form zusammenpassen. Das gibt es nur bei A mit T und G mit C."
+            info: "Zwei Kerben greifen nicht ineinander. Es braucht Zapfen als Gegenstück."
+        explanation: "Eine kurze Base mit zwei Kerben ist C. Ihr Partner ist die lange Base mit zwei Zapfen, G."
       - type: single-choice
         id: kopie-erklaeren
-        text: "Vor einer Zellteilung färbt ein Forscher die beiden Stränge einer Doppelhelix rot, sie gelten als alt. Dann kopiert die Zelle die DNA, es entstehen zwei Doppelhelices aus neu gebauten Strängen und den alten. Was findet er?"
+        text: "Vor einer Zellteilung färbt ein Forscher die beiden Stränge einer Doppelhelix rot, sie gelten als alt. Dann kopiert die Zelle die DNA, und es entstehen zwei Doppelhelices. Was findet er in den beiden neuen Doppelhelices?"
         options:
           - text: "Eine Doppelhelix hat zwei rote Stränge, die andere keinen."
             correct: false
@@ -150,25 +154,13 @@ blocks:
           - text: "Jede der beiden Doppelhelices hat einen roten und einen neuen Strang."
             correct: true
             info: "Jeder alte Strang dient als Vorlage und bekommt einen neu gebauten Gegenstrang."
-          - text: "Beide Doppelhelices haben zwei neue Stränge, die alten sind verschwunden."
+          - text: "Keine hat rote Stränge, denn die alten werden beim Kopieren abgebaut."
             correct: false
-            info: "Die alten Stränge werden nicht abgebaut. Sie bleiben als Vorlage in den neuen Doppelsträngen."
-          - text: "Beide Doppelhelices haben zwei rote Stränge."
+            info: "Die alten Stränge werden nicht abgebaut: Sie bleiben als Vorlage in den neuen Doppelsträngen erhalten."
+          - text: "Jede hat zwei rote Stränge, weil die Zelle auch den Gegenstrang rot weitergibt."
             correct: false
-            info: "Es gibt nur zwei alte Stränge, und jede Doppelhelix hat nur zwei Stränge: Das würde vier alte brauchen."
+            info: "Es gibt nur zwei alte Stränge. Zwei Doppelhelices mit je zwei roten Strängen bräuchten vier."
         explanation: "Jeder alte Strang bestimmt seinen Gegenstrang. Darum besteht jede neue Doppelhelix aus einem alten und einem neuen Strang."
-      - type: number
-        id: viele-folgen
-        text: "Wie viele Basenplätze braucht ein Strangstück mindestens, damit mehr als 1000 verschiedene Basenfolgen möglich sind? Jeder Platz darf A, T, G oder C sein."
-        answer: 5
-        tolerance: 0
-        mistakes:
-          - { answer: 4, message: "Vier Plätze ergeben 4 · 4 · 4 · 4 = 256 Folgen. Das sind noch keine 1000." }
-          - {
-              answer: 250,
-              message: "Du hast 1000 durch 4 geteilt. Jeder zusätzliche Platz vervierfacht die Zahl der Folgen, er addiert nicht 4.",
-            }
-        explanation: "Bei 5 Plätzen sind es 4 · 4 · 4 · 4 · 4 = 1024 Folgen. Jeder Platz vervierfacht die Möglichkeiten."
       - type: single-choice
         id: messung-pruefen
         text: "Mia misst in zwei Proben von Doppelstrang-DNA aus Zellkernen die Anteile der Basen. Probe X: 21 % A und 29 % G. Probe Y: 30 % A und 20 % T. Bei einer Probe ist ein Messfehler sicher. Welche Aussage stimmt?"
@@ -182,7 +174,7 @@ blocks:
           - text: "Bei beiden Proben, denn die Anteile von A und G müssten gleich sein."
             correct: false
             info: "A und G sind verschiedene Paare, ihre Anteile dürfen verschieden sein."
-          - text: "Bei keiner Probe, denn die Anteile der Basen dürfen beliebig sein."
+          - text: "Bei Probe X, weil dort G mehr ist als A. In einer Doppelhelix sind alle Basen gleich häufig."
             correct: false
-            info: "Weil jede Base nur einen Partner hat, sind die Anteile von A und T und von G und C gleich."
+            info: "Alle vier Basen müssen nicht gleich häufig sein. Gleich viele sind nur die Partner: A und T, G und C."
         explanation: "Aus der Paarung folgt: A gleich T und G gleich C. Probe Y verletzt das."

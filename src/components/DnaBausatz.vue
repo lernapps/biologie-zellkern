@@ -17,6 +17,8 @@ const props = defineProps<{
   joinLabel: string;
   /** The label of the button that takes the pieces apart again. */
   separateLabel: string;
+  /** The label of the reset button for screen readers. */
+  resetLabel: string;
   /** The message below the pieces when they are joined and all fit. */
   allFit: string;
   /** The message below the pieces when they are joined and some do not fit, with {n} for the number of places. */
@@ -167,7 +169,7 @@ function partnerX(index: number): number {
     </ol>
     <p class="dna-actions">
       <button type="button" @click="joined = !joined">{{ joined ? separateLabel : joinLabel }}</button>
-      <button type="button" @click="reset">↺</button>
+      <button type="button" :aria-label="resetLabel" @click="reset">↺</button>
     </p>
     <p v-if="status" aria-live="polite">{{ status }}</p>
   </div>
