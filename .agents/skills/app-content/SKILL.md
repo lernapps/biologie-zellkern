@@ -35,7 +35,7 @@ Zoom-Leiste aus #403 (`images/zoom-leiste-*.svg`, Farben cm #B85400, mm #1F6FB2,
 
 ## Sources
 
-Klexikon „DNA“ (CC BY-SA 4.0); NHGRI-Glossar (genome.gov/genetics-glossary: Deoxyribonucleic-Acid, Chromosome, Mitosis, Meiosis); de.wikipedia „Chromosom“, „Mitose“. Meiose, Crossing-over, Chromosom: Lernhelfer (Duden Learnattack) „Meiose“ und „Chromosomen“, DocCheck Flexikon „Meiose“, „Chromosom“, „Zellkern“ (Kerndurchmesser 5 bis 16 µm bei Säugetierzellen), alle am 2026-12-13 geöffnet. Nur Fakten übernommen, keine Sätze. Ungeprüft: DNA-Zahlen aus einer Primärquelle.
+Klexikon „DNA“ (CC BY-SA 4.0); NHGRI-Glossar (genome.gov/genetics-glossary: Deoxyribonucleic-Acid, Chromosome, Mitosis, Meiosis); de.wikipedia „Chromosom“, „Mitose“. Meiose, Crossing-over, Chromosom: Lernhelfer (Duden Learnattack) „Meiose“ und „Chromosomen“, DocCheck Flexikon „Meiose“, „Chromosom“, „Zellkern“ (Kerndurchmesser 5 bis 16 µm bei Säugetierzellen), alle am 2026-12-13 geöffnet. Zellplatte bei Pflanzen: de.wikipedia „Mitose“ (Phragmoplast, scheidende Platte). Polkörper: DocCheck Flexikon „Meiose“ (eine Eizelle und 2–3 Polkörper). Fruchtfliege 4 Chromosomenpaare: Lernhelfer „Drosophila – Modellorganismus der Genetik“. Karyotyp-Bild: NHGRI-Bildergalerie (genome.gov/image-gallery: Bilder gemeinfrei, wenn nicht anders vermerkt; Credit National Human Genome Research Institute), geöffnet 2026-12-13. Nur Fakten übernommen, keine Sätze. Ungeprüft: DNA-Zahlen aus einer Primärquelle.
 
 ## Adding a chapter or round
 

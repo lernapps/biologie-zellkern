@@ -14,7 +14,7 @@ blocks:
         image: images/karyotyp.jpg
         alt: "Zeichnung der Chromosomen eines Menschen, nach Größe geordnet. Jede Nummer von 1 bis 22 zeigt zwei gleich große Chromosomen nebeneinander, die in der Mitte eine orange Einschnürung haben. Rechts in einem Kasten stehen die Geschlechtschromosomen: X und Y oder zwei X."
         caption: "Der Chromosomensatz eines Menschen, nach Paaren geordnet. Jedes Chromosom hat eine orange Einschnürung. Beschriftung im Bild: Sex chromosomes heißt Geschlechtschromosomen."
-        source: "https://commons.wikimedia.org/wiki/File:Human_karyotype_diagram_showing_autosomes_and_sex_chromosomes_-_NHGRI.jpg (zugeschnitten, verkleinert)"
+        source: "https://commons.wikimedia.org/wiki/File:Human_karyotype_diagram_showing_autosomes_and_sex_chromosomes_-_NHGRI.jpg (zugeschnitten, verkleinert; gemeinfrei laut https://www.genome.gov/image-gallery)"
         author: National Human Genome Research Institute
         licence: gemeinfrei
   - type: section
