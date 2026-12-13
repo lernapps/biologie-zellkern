@@ -127,17 +127,17 @@ Lernende (Klasse 9-10) bauen ein DNA-Modell, wickeln es zum Chromosom auf und sc
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
@@ -149,6 +149,41 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
+
+**Figuren (Orchestrator, 2026-12-13, ersetzt „Biologie-Kurs der 10“):** Klasse 9b mit Herrn Okafor; Lernende aus dem Pool Lena, Tarik, Mia, Ida, Karim. Nur dort, wo ein Fall sie braucht, beim ersten Auftritt kurz eingeführt; Namen und Rollen im Inhaltsleitfaden festhalten.
+
+**Seiten (Dateien `src/<kapitel>/<seite>.yaml`):**
+- Kapitel `im-zellkern`: `das-brauchst-du` (recap `tierzelle-pflanzenzelle`), `dna-modell` (Kompetenz `dna-modell`), `chromosomen` (Kompetenz `chromosomen`).
+- Kapitel `zellteilung`: `das-brauchst-du` (recap `befruchtung` aus #413 und `chromosomen`), `mitose` (`mitose`), `meiose` (`meiose`).
+- Gleiche Abschnitts-IDs: `einstieg`, `bau` (Teil, Bau, Funktion, Grund), `modell` (Komponente), `uebung`, `ausblick`.
+
+**Engagement je Seite:**
+- dna-modell: Opening = Zoom-Leiste Zelle → Kern → nm und die Frage „Wie passen 2 m DNA in einen Kern?“ (Antwort erst auf `chromosomen`). Change = lesen, `DnaBausatz` (Leiter bauen, Basen passen nur paarweise), 3D-Doppelhelix. Reward = Gegenstrang ablesen und erklären, warum Kopieren dadurch geht („halb alt, halb neu“). Story: Frau/Herr Okafors Klasse 9b bekommt eine Basenfolge als Befund.
+- chromosomen: Opening = Rückgriff auf die Frage der 2 m. Change = `ChromosomPacken` (Regler Leiter → Faden → Schleifen → Chromosom), Karyotyp (normal), 3D-Chromosom. Reward = Ein-/Zwei-Chromatid- und homologe Chromosomen an einem Fall unterscheiden.
+- mitose: Opening = „Warum muss die DNA vor der Teilung verdoppelt werden?“ als Beobachtung am Zwiebelwurzel-Mikrofoto. Change = Zellzyklus-Kreis, `PhasenSchieber` (Modus Mitose), Mikrofoto-Satz. Reward = geführte Zählaufgabe über einen Bildausschnitt (Zellen je Phase → Anteil, relative Dauer).
+- meiose: Opening = „Warum sind Geschwister verschieden?“ (Fall 9b). Change = `PhasenSchieber` (Mitose und Meiose nebeneinander: zwei gleiche gegen vier verschiedene Zellen), Neukombination und Crossing-over als Prinzip. Reward = Vorhersage und Zählen von Kombinationen (2^23).
+
+**Prerequisites ohne Übung in der App:** `tierzelle-pflanzenzelle` (#403) und `befruchtung` (#413) als Recap-Seiten am Kapitelanfang (kompakt, höchstens zwei Kontrollfragen).
+
+**Muster je Kompetenz:**
+- dna-modell: Bau = `DnaBausatz` (Exercise-Komponente); Gegenstrang = `generated` (Basenfolge, typische Fehler: A-C, A-G); Erklärung „warum Kopieren geht“ = `single-choice` mit plausiblen falschen Erklärungen; Fehler in einem Modell finden = `multiple-choice`.
+- chromosomen: Zuordnen = `matching` (Teil ↔ Funktion, Bild als `material`); Chromatid-/Homologen-Fälle = `single-choice` mit Skizze; Zählaufgabe = `number` (Chromatiden in einer Zelle); `true-false` mit Grund.
+- mitose: Phase am Mikrofoto = `single-choice` mit `material`; Reihenfolge = `ordering`; Zählaufgabe DNA/Chromosomen je Phase = `generated` mit `mistakes`; Datenaufgabe Phasenanteile = `number`.
+- meiose: Vergleich Mitose/Meiose = `matching`; Fehler in einer Aussage = `multiple-choice`; Kombinationen = `number` (2^n) mit typischen Fehlwerten; Vorhersage (Folgen einer ausgebliebenen Trennung) = `single-choice` mit Begründung. Gilt für alle: mindestens die Hälfte Anwenden/Erklären/Deuten, keine Regel im Aufgabentext, Position der richtigen Option gemischt.
+
+**Komponenten (`prefer-built-in-block`: kein Block kann Bauen und Bewegen mit Regelprüfung):**
+- `MikroskopZoom` (kopiert aus #403, Herkunft im Dateikopf, Stufe nm aktiv): Lernende wählen eine Stufe und sehen Größenleiste und Bild; Anzeige, kein Prüfen.
+- `DnaBausatz`: Lernende ziehen/wählen Basen für den Gegenstrang; prüft die Paarung; kann Länge und Reihenfolge nicht frei bewerten.
+- `ChromosomPacken`: Regler über fünf Stufen, Text je Stufe; reine Anzeige.
+- `PhasenSchieber`: Lernende schieben farbige Stäbchen durch die Phasen; prüft Reihenfolge und Zahl je Phase; zeigt Mitose und Meiose nebeneinander.
+- Je höchstens 20 kB gzip, Logik in `<Name>.ts`, Test, `nojs`-Text mit Bilderfolge.
+
+**Daten:** `src/data/phasen.yaml` (Phase, Chromosomen, Chromatiden, DNA-Menge), `src/data/basen.yaml` (Base, Partner, Gruppe). Jede Tatsache einmal.
+
+**Bilder und Modelle:** Bilderliste aus dem Checkpoint Recherche; jedes fremde Bild mit `author`, `licence` (SPDX), `source`. 3D: `src/models/<name>.glb` + `.yaml`, `three@0.187.0`, Poster = erste Ansicht, Marker mit `node`. Selbst zu zeichnen nur, was es nicht gibt (DNA-Bau-Schema, Chromosomenbau, Zoom-Stufen nm), mit Fable aus einer Vorlage.
+
+**Neues Kapitel später:** Seiten-YAML kopieren, Abschnitts-IDs behalten, `phasen.yaml` erweitern.
+
 
 ## Code
 
@@ -168,12 +203,17 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Muster-Seite dna-modell: Recap-Seite des Kapitels, Seite dna-modell mit Zoom bis nm (MikroskopZoom kopiert), DnaBausatz, Struktur-Funktion-Text, 3D-Doppelhelix (Fable oder PDB), 4+ Übungen; Tabelle struktur-funktion.md
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite chromosomen: ChromosomPacken, Karyotyp (normal), 3D-Chromosom, Übungen zu Chromatid und homologen Chromosomen
+- [ ] Kapitel zellteilung: Recap-Seite (befruchtung, chromosomen) und Seite mitose: Zellzyklus, PhasenSchieber, Mikrofoto-Satz Zwiebelwurzel, geführte Zählaufgabe
+- [ ] Seite meiose: PhasenSchieber Mitose und Meiose nebeneinander, Neukombination, Crossing-over, Fall Klasse 9b, Übungen
+- [ ] Medienübersicht, Glossar, Lizenzdateien (LICENSE, LICENSE-CONTENT.md, README), Selbsteinschätzungen, Zählprüfung aller Übungen per Skript
+<!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
