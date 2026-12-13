@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: biologie-zellkern, first version
@@ -214,7 +214,7 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Zoom-Leiste nm von #414 übernehmen (Herkunft nennen). Kerndurchmesser mit geöffneter Quelle belegen. Basenpaare im Modell als eine Gruppe ausblendbar (Rückgrat bleibt). Rückmeldungen auf einen Grund je Option kürzen. Fachprüfer vorab nur über die Übungen dieser Seite. Vorschau-PR darf jetzt angelegt werden.
-- [ ] Seite chromosomen: ChromosomPacken, Karyotyp (normal), 3D-Chromosom, Übungen zu Chromatid und homologen Chromosomen
+- [x] Seite chromosomen: ChromosomPacken, Karyotyp (normal), 3D-Chromosom, Übungen zu Chromatid und homologen Chromosomen
 - [ ] Kapitel zellteilung: Recap-Seite (befruchtung, chromosomen) und Seite mitose: Zellzyklus, PhasenSchieber, Mikrofoto-Satz Zwiebelwurzel, geführte Zählaufgabe
 - [ ] Seite meiose: PhasenSchieber Mitose und Meiose nebeneinander, Neukombination, Crossing-over, Fall Klasse 9b, Übungen
 - [ ] Medienübersicht, Glossar, Lizenzdateien (LICENSE, LICENSE-CONTENT.md, README), Selbsteinschätzungen, Zählprüfung aller Übungen per Skript
