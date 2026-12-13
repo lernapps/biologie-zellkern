@@ -48,16 +48,17 @@ Nach dieser Seite kannst du das Prinzip der Meiose beschreiben und erklären, wa
 ### Meiose: Schritte, Aufgaben, Gründe
 
 - **Einfacher und doppelter Chromosomensatz.** Eine Körperzelle hat von jedem Chromosom zwei, eines vom Vater und eines von der Mutter: Beim Menschen sind das 46. Das ist der doppelte Satz. Eine Keimzelle hat nur 23, einen einfachen Satz. *Warum?* Bei der Befruchtung verschmelzen zwei Keimzellen. Hätten sie schon den doppelten Satz, würde die Zahl in jeder Generation wachsen.
-- **Meiose I (Reduktionsteilung): die homologen Chromosomen werden getrennt.** Zuerst lagern sich die homologen Paare aneinander. Dabei tauschen sie Stücke aus, das heißt **Crossing-over**. Dann liegen die Paare in der Mitte, und die Spindelfasern ziehen von jedem Paar ein Chromosom zu jedem Pol. Es entstehen zwei Zellen mit einfachem Satz, aber noch mit Zwei-Chromatid-Chromosomen. *Warum halbiert sich hier die Zahl?* Weil ganze Chromosomen verteilt werden, nicht Chromatiden.
-- **Meiose II (Äquationsteilung): die Chromatiden werden getrennt.** Sie läuft wie eine Mitose. Dazwischen wird die DNA nicht noch einmal kopiert. Es entstehen vier Zellen, jede mit einem einfachen Satz aus Ein-Chromatid-Chromosomen. Bei der Bildung von Eizellen sind es eine Eizelle und drei kleine Zellen, die verloren gehen. *Warum noch eine Teilung?* Damit jede Keimzelle nur eine Chromatide jedes Chromosoms bekommt.
+- **Meiose I (Reduktionsteilung): die homologen Chromosomen werden getrennt.** Reduktion heißt Verminderung: Die Zahl der Chromosomen wird kleiner. Zuerst lagern sich die homologen Paare aneinander. Dabei tauschen sie Stücke aus, das heißt **Crossing-over**. *Warum lagern sie sich an?* So werden die Paare gemeinsam in die Mitte geführt und können später getrennt werden. Dann liegen die Paare in der Mitte, und die Spindelfasern ziehen von jedem Paar ein Chromosom zu jedem Pol. Es entstehen zwei Zellen mit einfachem Satz, aber noch mit Zwei-Chromatid-Chromosomen. *Warum halbiert sich hier die Zahl?* Weil ganze Chromosomen verteilt werden, nicht Chromatiden.
+- **Meiose II (Äquationsteilung): die Chromatiden werden getrennt.** Äquation heißt gleiche Verteilung der Chromatiden. Sie läuft wie eine Mitose. Dazwischen wird die DNA nicht noch einmal kopiert. Es entstehen vier Zellen, jede mit einem einfachen Satz aus Ein-Chromatid-Chromosomen. *Warum noch eine Teilung?* Damit jede Keimzelle nur ein Chromatid jedes Chromosoms bekommt.
 - **Neukombination: zwei Gründe, warum Keimzellen verschieden sind.** Erstens verteilt sich jedes Paar zufällig: Welches Chromosom zu welchem Pol geht, entscheidet der Zufall. Beim Menschen ergibt das $2^{23}$, also rund 8,4 Millionen Kombinationen. Zweitens mischt das Crossing-over mütterliche und väterliche Stücke. Darum sind auch Geschwister verschieden.
+- **Eizellen:** Bei der Bildung von Eizellen bleibt von den vier Zellen nur eine groß. Die anderen drei, die Polkörper, gehen verloren. Das Prinzip der Meiose bleibt gleich.
 
 Mitose und Meiose im Vergleich:
 - Merkmal | Mitose | Meiose
 - Teilungen | eine | zwei
 - Zellen am Ende | zwei | vier
-- Chromosomen je Zelle | wie die Mutterzelle | halb so viele
-- Zellen untereinander | erbgleich | verschieden
+- Chromosomen je Zelle | gleich viele | halb so viele
+- Zellen untereinander | gleich | verschieden
 
 - **Meiose**: Die Kernteilung, bei der aus einer Zelle mit doppeltem Chromosomensatz vier Keimzellen mit einfachem Satz entstehen. Sie hat zwei Teilungen.
 
@@ -83,16 +84,20 @@ Interaktiv: Meiose der Modellzelle in neun Phasen: Paarung der homologen Chromos
 
 - Aufgabe `zweimal-kopiert` (unten)
 
+### Wie es weitergeht
+
+Damit weißt du, wie die Erbinformation gespeichert, verpackt und an neue Zellen weitergegeben wird. Wie aus ihr Merkmale werden und wie sie vererbt werden, lernst du im Thema Vererbung.
+
 ### Aufgabe skizze-meiose
 
-- Aufgabe: Karim skizziert die Meiose einer Zelle mit 8 Chromosomen. Nach der Meiose I zeichnet er zwei Zellen mit je 4 Chromosomen, jedes aus einer einzigen Chromatide. Was stimmt an der Zeichnung nicht?
+- Aufgabe: Karim skizziert die Meiose einer Zelle mit 8 Chromosomen. Nach der Meiose I zeichnet er zwei Zellen mit je 4 Chromosomen, jedes aus einem einzigen Chromatid. Was stimmt an der Zeichnung nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Chromosomen müssten noch zwei Chromatiden haben, die erst in der Meiose II getrennt werden. – Nach der Meiose I sind die homologen Chromosomen getrennt, die Chromatiden aber noch verbunden.
+  - ✓ Sie müssten noch zwei Chromatiden haben, die erst in der Meiose II getrennt werden. – Nach der Meiose I sind die homologen Chromosomen getrennt, die Chromatiden aber noch verbunden.
   - ✗ Jede Zelle müsste 8 Chromosomen haben, weil die Zahl bei der Meiose I gleich bleibt. – In der Meiose I wird die Zahl der Chromosomen halbiert: Es werden ganze Chromosomen verteilt.
   - ✗ Es müssten vier Zellen sein, weil die Meiose I schon vier Zellen liefert. – Vier Zellen gibt es erst nach der Meiose II. Nach der Meiose I sind es zwei.
   - ✗ Jede Zelle müsste 2 Chromosomen haben, weil es 4 Paare mit je 2 Chromosomen gibt. – Jede Zelle bekommt von jedem der 4 Paare ein Chromosom, also 4 Chromosomen.
-- Lösung: Die Chromosomen müssten noch zwei Chromatiden haben, die erst in der Meiose II getrennt werden.
+- Lösung: Sie müssten noch zwei Chromatiden haben, die erst in der Meiose II getrennt werden.
 - Erklärung: Nach der Meiose I hat jede Zelle 4 Chromosomen mit je zwei Chromatiden.
 - Link: [../?via=tutor#skizze-meiose](../?via=tutor#skizze-meiose)
 

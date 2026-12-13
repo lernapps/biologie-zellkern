@@ -87,6 +87,10 @@ Bild: Modell einer DNA-Doppelhelix, die Achse steht senkrecht. Zwei graue Strän
 
 - Aufgabe `messung-pruefen` (unten)
 
+### Wie es weitergeht
+
+Auf der nächsten Seite siehst du, wie die zwei Meter DNA in den winzigen Zellkern passen: Die Zelle wickelt sie zu Chromosomen auf.
+
 ### Aufgabe gegenstrang-bauen
 
 - Was zu tun ist: Ein Strang aus sechs Basen ist gegeben. Das Kind setzt an jedem der sechs Plätze die passende Base des Gegenstrangs ein (vier Knöpfe: A, T, G, C) und drückt „Prüfen“. Mit dem Knopf „Zusammenstecken“ kann es vorher sehen, ob die Teile ineinander passen.

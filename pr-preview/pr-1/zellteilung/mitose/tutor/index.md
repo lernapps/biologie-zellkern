@@ -53,17 +53,17 @@ Ein **Zellzyklus** ist die Zeit von einer Teilung bis zur nächsten. Er hat zwei
 
 - **Interphase: die Zeit zwischen den Teilungen, den größten Teil des Zyklus.** Die Zelle wächst, arbeitet und kopiert ihre DNA (S-Phase). Danach hat jedes Chromosom zwei Chromatiden. *Warum jetzt?* Die Kopie muss fertig sein, bevor die Zelle sich teilt. Sonst bekäme jede neue Zelle zu wenig DNA.
 - **Mitose: die Teilung des Zellkerns.** Sie hat vier Phasen. In der **Prophase** verdichten sich die Chromosomen zu Stäbchen, die Kernhülle löst sich auf, und die Spindelfasern bilden sich. Das sind Fasern, die die Chromatiden ziehen. *Warum?* Kurze Stäbchen lassen sich leicht bewegen, und ohne Kernhülle kommen die Fasern an die Chromosomen.
-- In der **Metaphase** ordnen sich die Chromosomen in der Mitte der Zelle an, in der Äquatorialebene. *Warum?* So liegt zu jeder Seite genau eine Chromatide jedes Chromosoms.
-- In der **Anaphase** ziehen die Spindelfasern die Schwesterchromatiden am Zentromer auseinander. Jede Chromatide ist jetzt ein eigenes Chromosom und wandert zu einem Pol der Zelle.
-- In der **Telophase** bilden sich um beide Gruppen neue Kernhüllen, die Chromosomen entspannen sich wieder.
-- **Zytokinese: Die Zelle teilt sich in zwei.** Tierzellen schnüren sich durch, Pflanzenzellen bauen in der Mitte eine neue Zellwand ein. Es entstehen zwei **Tochterzellen**. Jede hat einen Kern mit allen Chromosomen. Sie sind **erbgleich**, weil jede Chromatide eine genaue Kopie ist.
+- In der **Metaphase** ordnen sich die Chromosomen in der Mitte der Zelle an, in der Äquatorialebene. *Warum?* So liegt zu jeder Seite genau ein Chromatid jedes Chromosoms.
+- In der **Anaphase** ziehen die Spindelfasern die Schwesterchromatiden am Zentromer auseinander. Jedes Chromatid ist jetzt ein eigenes Chromosom und wandert zu einem Pol, einem Ende der Zelle. *Warum?* So bekommt jede Seite von jedem Chromosom genau eine Kopie.
+- In der **Telophase** bilden sich um beide Gruppen neue Kernhüllen, die Chromosomen entspannen sich wieder. *Warum?* Die Kernhülle schützt die DNA, und gelockerte Chromosomen kann die Zelle wieder ablesen.
+- **Zytokinese: Die Zelle teilt sich in zwei.** Tierzellen schnüren sich durch, Pflanzenzellen bauen in der Mitte eine neue Zellwand ein. Es entstehen zwei **Tochterzellen**. Jede hat einen Kern mit allen Chromosomen. Sie sind **erbgleich**, weil jedes Chromatid eine genaue Kopie ist. Die Zelle, die sich geteilt hat, heißt Mutterzelle.
 - Merk dir: **Die Mitose halbiert die Zahl der Chromosomen nicht.** Verdoppelt wird die DNA vorher in der S-Phase, nicht in der Mitose.
 
 ### Die Phasen durchlaufen
 
 Eine Modellzelle hat vier Chromosomen, zwei Paare. Das helle und das dunkle Stäbchen jeder Farbe sind ein homologes Paar, eines vom Vater, eines von der Mutter. Schalte Phase für Phase weiter und achte auf die Zahl unter dem Bild.
 
-Interaktiv: Sechs Phasen der Mitose an einer Modellzelle mit vier Chromosomen: 1 Interphase vor dem Kopieren, 4 Chromosomen mit je einer Chromatide. 2 Interphase nach dem Kopieren, 4 Chromosomen mit je zwei Chromatiden. 3 Prophase, die Chromosomen verdichten sich. 4 Metaphase, alle in der Mitte. 5 Anaphase, die Chromatiden wandern zu den Polen. 6 Telophase, zwei Tochterzellen mit je 4 Chromosomen.
+Interaktiv: Sechs Phasen der Mitose an einer Modellzelle mit vier Chromosomen: 1 Interphase vor dem Kopieren, 4 Chromosomen mit je einem Chromatid. 2 Interphase nach dem Kopieren, 4 Chromosomen mit je zwei Chromatiden. 3 Prophase, die Chromosomen verdichten sich. 4 Metaphase, alle in der Mitte. 5 Anaphase, die Chromatiden wandern zu den Polen. 6 Telophase, zwei Tochterzellen mit je 4 Chromosomen.
 
 - **Zellzyklus**: Die Zeit von einer Zellteilung bis zur nächsten, mit Interphase und Mitose.
 
@@ -86,6 +86,10 @@ Interaktiv: Sechs Phasen der Mitose an einer Modellzelle mit vier Chromosomen: 1
 - Aufgabe `dauer` (unten)
 
 - Aufgabe `ohne-kopieren` (unten)
+
+### Wie es weitergeht
+
+Bei der Mitose bleiben alle Chromosomen erhalten. Keimzellen brauchen aber nur die Hälfte. Wie die Zelle das schafft, zeigt die Meiose auf der nächsten Seite.
 
 ### Aufgabe phasen-bestimmen
 
@@ -120,7 +124,7 @@ Interaktiv: Sechs Phasen der Mitose an einer Modellzelle mit vier Chromosomen: 1
 
 ### Aufgabe zaehlen-anaphase
 
-- Aufgabe: Wie viele Zellen des Ausschnitts haben ihre Chromosomen gerade in zwei getrennten Gruppen an den Enden der Zelle, in der Anaphase oder Telophase? Zähle Zellen, nicht Gruppen.
+- Aufgabe: Wie viele Zellen des Ausschnitts haben ihre Chromosomen gerade in zwei getrennten Gruppen, in der Anaphase oder Telophase? Zähle Zellen, nicht Gruppen. Ein Knäuel aus Fäden in nur einer Gruppe zählt nicht.
 - Antwortformat: eine Zahl eintippen
 - Lösung: 4
 - Erklärung: Vier Zellen haben zwei getrennte Chromosomengruppen: zwei links und zwei in der Mitte.
