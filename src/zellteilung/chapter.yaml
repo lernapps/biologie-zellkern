@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Zellteilung: Mitose und Meiose"
+summary: Du schiebst Chromosomen durch die Phasen der Mitose und der Meiose und erklärst, warum Körperzellen gleich und Keimzellen halb viele Chromosomen bekommen.
+pages: [das-brauchst-du, mitose, meiose]
