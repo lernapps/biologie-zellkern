@@ -1,0 +1,172 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das DNA-Modell
+description: "Mit einem einfachen Modell erklären, wie die Erbinformation in der DNA gespeichert ist."
+competencies: [dna-modell]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie ist die Bauanleitung gebaut?
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du mit einem Modell erklären, wie die Erbinformation in der DNA gespeichert ist. Die Klasse 9b von Herrn Okafor baut dazu ein DNA-Modell. Du baust mit.
+
+          Der **Zellkern** ist eine Kugel von etwa 6 µm Durchmesser. In ihm liegt die Bauanleitung der Zelle. Sie ist ein Faden, der nur etwa 2 nm dick ist. Ein Nanometer (nm) ist ein Tausendstel Mikrometer. Das Lichtmikroskop zeigt das nicht mehr, darum nutzt man Modelle.
+      - type: figure
+        image: images/zoom-leiste-nm.svg
+        alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange, blass), Millimeter (blau, blass), Mikrometer (violett, blass) und Nanometer (grün, hervorgehoben, mit Zeiger darüber)."
+        caption: "Die Größenleiste. Der Zeiger steht jetzt auf nm: so klein ist die Breite der DNA. Jeder Abschnitt ist tausendmal kleiner als der davor."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: bau
+    title: "Aufbau der DNA: Teile, Aufgaben, Gründe"
+    blocks:
+      - type: text
+        text: |
+          DNA ist die Abkürzung für Desoxyribonukleinsäure. Stell sie dir als verdrehte Strickleiter vor. Das Bild zeigt sie gerade gezogen.
+      - type: figure
+        image: images/dna-leiter.svg
+        alt: "Zeichnung einer DNA-Leiter, gerade gezogen: links und rechts je ein grauer Strang aus Kugeln (Phosphat) und Fünfecken (Zucker), dazwischen sechs Sprossen aus je zwei farbigen Plättchen. Orange und blau sowie grün und violett greifen ineinander."
+        caption: "Die DNA als gerade Leiter: zwei Stränge außen, Basenpaare als Sprossen."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          - **Zucker-Phosphat-Strang: zwei lange Ketten außen.** Zucker und Phosphat wechseln sich ab wie die Glieder einer Kette. Die Kette trägt die Basen in fester Reihe. *Warum so?* Die Glieder sind fest verbunden, darum bricht der Strang nicht leicht. Die Basen hängen innen und sind geschützt.
+          - **Basen: vier Sorten, A, T, G und C, nach innen gerichtet.** Sie sind die Buchstaben der Anleitung. Die Reihenfolge der Basen ist die Erbinformation. *Warum so?* Aus vier Buchstaben lassen sich in langer Reihe unvorstellbar viele Texte schreiben.
+          - **Basenpaar: zwei Basen gegenüber, die zusammen passen.** A passt nur zu T, G passt nur zu C. A und G sind große Basen, T und C kleine. Ein großes und ein kleines füllen genau den Platz zwischen den Strängen. Zwei große wären zu breit, zwei kleine ließen eine Lücke. *Folge:* Im Doppelstrang gibt es so viele A wie T und so viele G wie C.
+          - **Doppelhelix: die Leiter ist wie eine Schraube verdreht.** Dadurch liegt sie dicht gepackt, die Basen sind von den Strängen umhüllt.
+          - **Kopieren: Jeder Strang bestimmt seinen Gegenstrang.** *Warum?* Jede Base hat nur einen Partner, darum ist zu einem Strang der zweite festgelegt. Vor einer Zellteilung trennen sich die Stränge, und an jeden wird ein neuer Gegenstrang gebaut. So entstehen zwei gleiche Doppelstränge, je mit einem alten und einem neuen Strang.
+      - type: definition
+        term: DNA
+        explanation: Das Molekül, in dem die Erbinformation steht. Es besteht aus zwei Strängen, die zur Doppelhelix verdreht sind.
+      - type: definition
+        term: Basenpaar
+        explanation: Zwei Basen, die sich gegenüberliegen und zusammenpassen, A mit T und G mit C. Die Basenpaare sind die Sprossen der Leiter.
+      - type: definition
+        term: Doppelhelix
+        explanation: Die verdrehte Form der DNA, zwei Stränge, die sich wie bei einer Schraube umeinander winden.
+  - type: section
+    id: modell
+    title: Das Modell drehen
+    blocks:
+      - type: labelled-figure
+        image: images/dna-3d-poster.jpg
+        model: models/dna-doppelhelix.glb
+        alt: "Modell einer DNA-Doppelhelix, die Achse steht senkrecht. Zwei graue Stränge winden sich umeinander, dazwischen liegen zehn Basenpaare aus farbigen Plättchen. Marken: 1 Strang, 2 zweiter Strang, 3 ein Basenpaar A-T, 4 ein Basenpaar G-C."
+        caption: "Modell der Doppelhelix mit zehn Basenpaaren. Lade das Modell, dann kannst du es drehen. Orange ist A, blau T, grün G und violett C."
+        legend: true
+        labels:
+          - { marker: "1", x: 68.4, y: 50.5, node: Strang_1, text: Strang 1 }
+          - { marker: "2", x: 32.4, y: 43.8, node: Strang_2, text: Strang 2 }
+          - { marker: "3", x: 51.4, y: 82.1, node: Basenpaar_1, text: "Basenpaar A-T" }
+          - { marker: "4", x: 49.7, y: 68.1, node: Basenpaar_3, text: "Basenpaar G-C" }
+        source: "eigenes 3D-Modell (src/models/dna-doppelhelix.glb), Poster vorgerendert"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: gegenstrang-bauen
+        component: DnaBausatz
+        props:
+          task: "Die 9b hat diesen Strang: {strand}. Setze an jedem Platz die passende Base des Gegenstrangs ein."
+          place: "Platz {n}, gegenüber von {base}"
+          choose: "Base {base} an Platz {n}"
+          joinLabel: Zusammenstecken
+          separateLabel: Auseinandernehmen
+          allFit: Alle Teile greifen ineinander.
+          someGap: "An {n} Platz oder Plätzen bleibt eine Lücke: Die Teile passen nicht zusammen."
+          someEmpty: Es fehlt noch an mindestens einem Platz eine Base.
+          shapes: [Platte mit einem Haken, Platte mit einer Kerbe, Platte mit zwei Haken, Platte mit zwei Kerben]
+          mistakes:
+            - "Du hast den Strang abgeschrieben. Gegenüber steht aber nicht dieselbe Base, sondern ihr Partner."
+            - "Du hast A mit G und T mit C gepaart. Das sind zwei große Basen oder zwei kleine, sie füllen den Platz zwischen den Strängen nicht richtig."
+            - "Du hast A mit C und G mit T gepaart. Die Partner hängen nicht von der Reihenfolge im Alphabet ab, sondern davon, welche Teile ineinander greifen."
+            - "Die Partner stimmen, aber du hast den Gegenstrang von hinten nach vorn gebaut. Die Reihenfolge muss Platz für Platz zum Strang passen."
+        examples:
+          accepted:
+            - { answer: "CTCGGA", seed: 1 }
+          rejected:
+            - { answer: "GAGCCT", seed: 1 }
+            - { answer: "AGGCTC", seed: 1 }
+      - type: number
+        id: anteil-g
+        text: "Lena misst in einem Stück Doppelstrang-DNA aus einem Zellkern: 28 % aller Basen sind A. Wie viel Prozent der Basen sind G?"
+        answer: 22
+        tolerance: 0
+        unit: "%"
+        mistakes:
+          - { answer: 28, message: "Das ist der Anteil von A, und von T. G ist ein anderes Paar: G gehört zu C." }
+          - { answer: 44, message: "G und C zusammen. Gefragt ist nur G." }
+          - { answer: 72, message: "So viel sind nicht A. Dazu gehört auch T." }
+        explanation: "28 % A und 28 % T, übrig bleiben 44 %. Davon sind je die Hälfte G und C."
+      - type: single-choice
+        id: fehler-finden
+        text: "Tarik hat zum Strang GATTCA den Gegenstrang CTAAGA gebaut. Er sagt: „Fertig, passt.“ Wo steckt ein Fehler?"
+        options:
+          - text: "Platz 6: Dort steht A gegenüber von A."
+            correct: true
+            info: "Zu A gehört T. Zwei A sind beide große Basen und greifen nicht ineinander."
+          - text: "Platz 2: Dort steht T gegenüber von A."
+            correct: false
+            info: "A und T sind ein Paar. Platz 2 ist in Ordnung."
+          - text: "Es gibt keinen Fehler, ein Gegenstrang darf dieselben Buchstaben wie der Strang haben."
+            correct: false
+            info: "Gleiche Buchstaben gegenüber gibt es nur, wenn ein Fehler vorliegt: Jede Base hat genau einen Partner."
+          - text: "Platz 4: Dort steht A gegenüber von T."
+            correct: false
+            info: "T und A sind ein Paar. Auch Platz 4 ist in Ordnung."
+        explanation: "Richtig wäre CTAAGT: Nur der letzte Platz weicht ab."
+      - type: single-choice
+        id: zwei-a
+        text: "Karim baut ein Modell der DNA und steckt an einer Sprosse zwei Basen A gegenüber voneinander ein. Was ist die Folge?"
+        options:
+          - text: "Nichts, denn A passt zu jeder Base."
+            correct: false
+            info: "A passt nur zu T. Das liegt an der Form und der Größe der Basen."
+          - text: "Die Sprosse ist zu breit, weil zwei große Basen mehr Platz brauchen als zwischen den Strängen ist."
+            correct: true
+            info: "Ein großes und ein kleines Teil füllen den Platz genau. Zwei große sind zusammen zu breit."
+          - text: "Die Sprosse ist zu schmal, weil A kleiner ist als T."
+            correct: false
+            info: "A ist größer als T. Darum passen zwei A nicht an dieselbe Sprosse."
+          - text: "Der Zucker-Phosphat-Strang bricht an dieser Stelle."
+            correct: false
+            info: "Der Strang besteht aus festen Gliedern. Das Problem liegt bei der Sprosse, nicht im Strang."
+        explanation: "Der Abstand ist für ein großes und ein kleines Teil gebaut."
+      - type: single-choice
+        id: kopie-erklaeren
+        text: "Warum kann die Zelle zu einem Strang der DNA einen zweiten, passenden Strang bauen?"
+        options:
+          - text: "Weil beide Stränge dieselbe Basenfolge haben und die Zelle sie nur abschreibt."
+            correct: false
+            info: "Die beiden Stränge haben nicht dieselbe Folge: Gegenüber von A steht T, gegenüber von G steht C."
+          - text: "Weil jede Base nur einen Partner hat, ist der neue Strang durch den alten festgelegt."
+            correct: true
+            info: "Der alte Strang gibt Platz für Platz vor, welche Base gegenüber stehen muss."
+          - text: "Weil der Zucker-Phosphat-Strang die Basenfolge vorgibt."
+            correct: false
+            info: "Zucker und Phosphat wiederholen sich immer gleich. Die Information steckt in den Basen."
+          - text: "Weil das Zellplasma für jede Basenfolge eine fertige Kopie bereithält."
+            correct: false
+            info: "Es gibt keine Kopien im Vorrat. Die Zelle baut den Strang Base für Base neu."
+        explanation: "Jede Base hat einen Partner, darum ist der Gegenstrang festgelegt."
+      - type: number
+        id: viele-folgen
+        text: "Ein DNA-Stück hat nur vier Plätze für Basen auf einem Strang. Wie viele verschiedene Basenfolgen sind möglich, wenn jeder Platz A, T, G oder C sein darf?"
+        answer: 256
+        tolerance: 0
+        mistakes:
+          - { answer: 16, message: "Das sind 4 mal 4. Du hast nur zwei Plätze gezählt." }
+          - {
+              answer: 24,
+              message: "Das wäre es, wenn jede Base nur einmal vorkommen dürfte. Hier darf eine Base mehrfach stehen.",
+            }
+          - { answer: 64, message: "Das sind drei Plätze: 4 mal 4 mal 4." }
+        explanation: "Jeder der vier Plätze hat vier Möglichkeiten: 4 · 4 · 4 · 4 = 256."

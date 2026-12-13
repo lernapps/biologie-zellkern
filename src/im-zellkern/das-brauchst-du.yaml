@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung: Tierzelle und Pflanzenzelle, vor allem der Zellkern."
+recap: biologie/tierzelle-pflanzenzelle
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Tierzelle und Pflanzenzelle:** Ich kann Tier- und Pflanzenzellen an Zellmembran, Zellplasma,
+      Zellkern, Zellwand, Vakuole und Chloroplasten unterscheiden.
+
+      Für dieses Kapitel brauchst du vor allem den **Zellkern**: eine Kugel mit eigener Hülle mitten in der Zelle. In ihm
+      liegt die Bauanleitung der Zelle, die Erbinformation. Das Kapitel zeigt, wie diese Anleitung gebaut ist.
+  - type: self-test
+    question: In welchem Teil einer Pflanzenzelle liegt die Erbinformation?
+    options:
+      - text: Im Zellkern
+        correct: true
+        info: Der Zellkern enthält die Erbinformation, die Bauanleitung der Zelle.
+      - text: In der Vakuole
+        correct: false
+        info: Die Vakuole speichert Wasser und gelöste Stoffe, nicht die Erbinformation.
+      - text: In der Zellwand
+        correct: false
+        info: Die Zellwand stützt die Zelle von außen und trägt keine Erbinformation.
+    right: Genau, die Erbinformation liegt im Zellkern.
+    wrong: "Schau noch einmal in die Wiederholung: Die Erbinformation liegt im Zellkern."

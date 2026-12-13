@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: biologie-zellkern, first version
@@ -25,6 +25,9 @@ Lernende (Klasse 9-10) bauen ein DNA-Modell, wickeln es zum Chromosom auf und sc
 ## Key decisions
 
 - Archetyp `explainer` (Format 2, `strand: biologie/zellen`): Seiten mit Erklärung, Modell-Komponenten und Übungen dazwischen; Auftrag und Regeln des Epics schreiben das vor.
+- Zoom: statt der Komponente `MikroskopZoom` ein `figure` mit der Zoom-Leiste (`zoom-leiste-nm.svg`, aus #403 abgeleitet, nm aktiv): `prefer-built-in-block`, die Stufen sind Bilder, kein Regler nötig. Entscheidung beim Bau der Musterseite.
+- 3D-Doppelhelix und Schema `dna-leiter.svg`: Fable aus Grundformen. Vorlagen geprüft: Servier/Commons-DNA-Zeichnungen passen nicht, weil Farben und Formen der Basen zu `DnaBausatz` und zum 3D-Modell passen müssen (A orange #D95F02, T blau #1F5FBF, G grün #1B7F4A, C violett #8E3FA8; A, G lang mit Zapfen, T, C kurz mit Kerben).
+- Quellen Meiose: Lernhelfer (Duden Learnattack) „Meiose“ und DocCheck Flexikon „Meiose“, geöffnet 2026-12-13 (Crossing-over, Reduktionsteilung).
 - Welle 3 (9-10): 2 Kapitel, 4 Bausteine (dna-modell, chromosomen, mitose, meiose), dazu je Kapitel eine Sammel-Wiederholung (`recap`).
 
 ## Notes
@@ -199,12 +202,12 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Muster-Seite dna-modell: Recap-Seite des Kapitels, Seite dna-modell mit Zoom bis nm (MikroskopZoom kopiert), DnaBausatz, Struktur-Funktion-Text, 3D-Doppelhelix (Fable oder PDB), 4+ Übungen; Tabelle struktur-funktion.md
+- [x] Muster-Seite dna-modell: Recap-Seite des Kapitels, Seite dna-modell mit Zoom bis nm (MikroskopZoom kopiert), DnaBausatz, Struktur-Funktion-Text, 3D-Doppelhelix (Fable oder PDB), 4+ Übungen; Tabelle struktur-funktion.md
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

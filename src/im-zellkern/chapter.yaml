@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Im Zellkern: DNA und Chromosomen"
+summary: Du baust ein DNA-Modell und erklärst, wie die DNA zum Chromosom verpackt wird.
+pages: [das-brauchst-du, dna-modell]
