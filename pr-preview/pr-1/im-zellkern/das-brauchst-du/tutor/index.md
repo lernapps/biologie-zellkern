@@ -47,7 +47,7 @@ Zellkern, Zellwand, Vakuole und Chloroplasten unterscheiden.
 Für dieses Kapitel brauchst du vor allem den **Zellkern**: eine Kugel mit eigener Hülle in der Zelle. In ihm
 liegt die Bauanleitung der Zelle, die Erbinformation. Das Kapitel zeigt, wie diese Anleitung gebaut ist.
 
-Kurztest: Lena sagt: „Die Erbinformation liegt im Zellplasma, dort passiert in der Zelle das meiste.“ Was stimmt?
-- Die Erbinformation liegt im Zellkern, nicht frei im Zellplasma. ✓: Der Zellkern mit seiner Hülle enthält die Erbinformation.
-- Lena hat recht, im Zellplasma liegt die Erbinformation.: Im Zellplasma laufen viele Vorgänge ab, die Erbinformation liegt aber im Zellkern.
-- Die Erbinformation liegt in der Zellwand.: Die Zellwand stützt die Zelle von außen.
+Kurztest: Eine Forscherin entfernt einer Zelle den Zellkern. Zellmembran und Zellplasma bleiben. Was kann die Zelle auf Dauer nicht mehr?
+- Neue Zellteile nach der Bauanleitung herstellen und sich teilen. ✓: Die Bauanleitung liegt im Zellkern. Ohne sie kann die Zelle nichts Neues bauen und sich nicht teilen.
+- Stoffe durch die Zellmembran aufnehmen.: Die Zellmembran bleibt, die Zelle nimmt Stoffe zunächst weiter auf.
+- Wasser im Zellplasma halten.: Das Zellplasma bleibt bestehen und hält Wasser.

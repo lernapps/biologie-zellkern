@@ -43,7 +43,7 @@ Den Bau eines Chromosoms beschreiben und Ein-Chromatid-, Zwei-Chromatid- und hom
 
 ### Wie passen zwei Meter DNA in einen Zellkern?
 
-Nach dieser Seite kannst du den Bau eines Chromosoms beschreiben und drei Arten von Chromosomen unterscheiden. Auf der letzten Seite hast du die DNA als Leiter gebaut. In jeder menschlichen Zelle ist die DNA zusammen etwa 2 m lang, der Zellkern misst aber nur wenige Mikrometer. Das ist, als solltest du einen Faden von mehr als 10 km Länge in einen Tennisball stopfen. Die Lösung: Die Zelle wickelt die DNA auf.
+Nach dieser Seite kannst du den Bau eines Chromosoms beschreiben und drei Arten von Chromosomen unterscheiden. Auf der letzten Seite hast du die DNA als Leiter gebaut. In jeder menschlichen Zelle ist die DNA zusammen etwa 2 m lang, der Zellkern misst aber nur wenige Mikrometer. Das ist, als solltest du einen Faden von vielen Kilometern Länge in einen Tennisball stopfen. Die Lösung: Die Zelle wickelt die DNA auf.
 
 Bild: Zeichnung der Chromosomen eines Menschen, nach Größe geordnet. Jede Nummer von 1 bis 22 zeigt zwei gleich große Chromosomen nebeneinander, die in der Mitte eine orange Einschnürung haben. Rechts in einem Kasten stehen die Geschlechtschromosomen: X und Y oder zwei X. Bildunterschrift: Der Chromosomensatz eines Menschen, nach Paaren geordnet. Jedes Chromosom hat eine orange Einschnürung. Beschriftung im Bild: Sex chromosomes heißt Geschlechtschromosomen.
 
@@ -53,7 +53,7 @@ Bild: Zeichnung der Chromosomen eines Menschen, nach Größe geordnet. Jede Numm
 - **Chromosom: die DNA noch stärker aufgewickelt, nur bei der Zellteilung.** Die Spulen werden zu einer Faser gedreht, die Faser zu Schleifen gelegt. So wird aus dem langen Faden ein kurzes Stäbchen, das man mit dem Lichtmikroskop sieht. *Warum so?* Beim Teilen der Zelle muss die DNA bewegt werden. Ein kurzes Stäbchen lässt sich leichter transportieren und verheddert sich nicht. Sonst liegt die DNA lockerer im Zellkern, so kann die Zelle sie lesen.
 - **Chromatid: ein einziges, aufgewickeltes DNA-Molekül.** Ein Chromosom hat entweder ein Chromatid oder, nach dem Kopieren der DNA, zwei. *Warum zwei?* Weil die Zelle ihre DNA vor der Teilung kopiert, liegen dann zwei identische Chromatiden nebeneinander. Man nennt sie Schwesterchromatiden. So bekommt später jede neue Zelle genau eine Kopie.
 - **Zentromer: die Einschnürung des Chromosoms.** Es hält die beiden Schwesterchromatiden zusammen. Bei der Teilung greifen dort Fasern an, die die Chromatiden auseinanderziehen. *Warum an dieser Stelle?* Dort sitzt die Verbindung, so zieht man beide Chromatiden zugleich.
-- **Homologe Chromosomen: zwei Chromosomen, die zusammenpassen.** In einer Körperzelle gibt es jedes Chromosom zweimal, ein Chromosom vom Vater und eines von der Mutter. Beide haben die gleiche Größe und tragen Informationen für dieselben Merkmale, sind aber nicht gleich. Beim Menschen sind das 23 Paare, also 46 Chromosomen. *Warum paarweise?* Die Zelle erhält einen Satz vom Vater und einen von der Mutter.
+- **Homologe Chromosomen: zwei Chromosomen, die zusammenpassen.** In einer Körperzelle gibt es jedes Chromosom zweimal, ein Chromosom vom Vater und eines von der Mutter. Beide sind etwa gleich groß und tragen Informationen für dieselben Merkmale, sind aber nicht gleich. Nur die Geschlechtschromosomen X und Y sind verschieden groß und passen nur zum Teil zusammen. Beim Menschen sind das 23 Paare, also 46 Chromosomen. *Warum paarweise?* Die Zelle erhält einen Satz vom Vater und einen von der Mutter.
 - **Nicht verwechseln:** Schwesterchromatiden sind Kopien desselben Chromosoms. Homologe Chromosomen sind zwei verschiedene Chromosomen mit der gleichen Aufgabe.
 
 ### Die DNA aufwickeln
@@ -96,7 +96,7 @@ Bild: Modell eines Chromosoms in X-Form. Zwei gleich geformte Chromatiden, ein b
 
 ### Aufgabe paare-zaehlen
 
-- Aufgabe: Das Bild zeigt den Chromosomensatz eines Menschen, in Paaren geordnet. Das Paar der Geschlechtschromosomen unten rechts zählt mit. Wie viele Paare homologer Chromosomen sind es?
+- Aufgabe: Das Bild zeigt den Chromosomensatz eines Menschen, in Paaren geordnet. Das Paar der Geschlechtschromosomen unten rechts zählt mit, auch wenn X und Y nur zum Teil zusammenpassen. Wie viele Paare homologer Chromosomen sind es?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 23
 - Erklärung: 22 nummerierte Paare und das Paar der Geschlechtschromosomen: 23 Paare.
@@ -108,14 +108,14 @@ Bild: Modell eines Chromosoms in X-Form. Zwei gleich geformte Chromatiden, ein b
 
 ### Aufgabe x-form-paar
 
-- Aufgabe: Ida sieht ein Chromosom in X-Form. Sie sagt: „Die beiden Arme sind ein homologes Paar, einer kommt vom Vater, einer von der Mutter.“ Was ist falsch?
+- Aufgabe: Ida sieht ein Chromosom in X-Form. Sie sagt: „Die beiden Hälften sind ein homologes Paar, eine kommt vom Vater, eine von der Mutter.“ Was ist falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Arme gehören beide zum Vater, weil jedes Chromosom nur von einem Elternteil stammt. – Ein Chromosom stammt von einem Elternteil, aber die beiden Arme sind keine zwei Chromosomen.
+  - ✗ Die Hälften gehören beide zum Vater, weil jedes Chromosom nur von einem Elternteil stammt. – Ein Chromosom stammt von einem Elternteil, aber die beiden Arme sind keine zwei Chromosomen.
   - ✗ Nichts, denn homologe Chromosomen hängen immer am Zentromer zusammen und bilden die X-Form. – Homologe Chromosomen sind getrennt. Am Zentromer hängen Schwesterchromatiden zusammen.
-  - ✗ Die Arme haben verschiedene DNA, weil sie unterschiedlich lang aussehen und sich unterscheiden. – Die Arme sind verschieden lang wegen der Lage des Zentromers. Die Chromatiden haben dieselbe DNA.
-  - ✓ Die Arme sind zwei Kopien. Ein homologes Paar sind zwei getrennte Chromosomen. – Die zwei Hälften der X-Form sind durch Kopieren entstanden und gleich. Homologe Chromosomen sind zwei verschiedene Chromosomen.
-- Lösung: Die Arme sind zwei Kopien. Ein homologes Paar sind zwei getrennte Chromosomen.
+  - ✗ Die Hälften haben verschiedene DNA, weil sie unterschiedlich lang aussehen und sich unterscheiden. – Die Hälften können verschieden lang wirken wegen der Lage des Zentromers. Die Chromatiden haben dieselbe DNA.
+  - ✓ Die Hälften sind zwei Kopien. Ein homologes Paar sind zwei getrennte Chromosomen. – Die zwei Hälften der X-Form sind durch Kopieren entstanden und gleich. Homologe Chromosomen sind zwei verschiedene Chromosomen.
+- Lösung: Die Hälften sind zwei Kopien. Ein homologes Paar sind zwei getrennte Chromosomen.
 - Erklärung: Schwesterchromatiden sind Kopien. Homologe Chromosomen sind Partner mit der gleichen Aufgabe.
 - Link: [../?via=tutor#x-form-paar](../?via=tutor#x-form-paar)
 
@@ -136,6 +136,6 @@ Bild: Modell eines Chromosoms in X-Form. Zwei gleich geformte Chromatiden, ein b
 
 - Aufgabe: Ordne jedem Begriff seine Aufgabe oder seinen Bau zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Histon – Eiweißspule, um die die DNA gewickelt ist; Zentromer – Stelle, die Schwesterchromatiden zusammenhält; Schwesterchromatid – Kopie desselben DNA-Moleküls; Homologes Chromosom – Partner aus der anderen Elternhälfte
+- Lösung: Histon – Eiweißspule, um die die DNA gewickelt ist; Zentromer – Stelle, die Schwesterchromatiden zusammenhält; Schwesterchromatid – Kopie desselben DNA-Moleküls; Homologes Chromosom – Partner vom anderen Elternteil
 - Erklärung: Histone spulen die DNA, das Zentromer hält Schwesterchromatiden, ein Schwesterchromatid ist eine Kopie, ein homologes Chromosom ein Partner.
 - Link: [../?via=tutor#begriffe-zuordnen](../?via=tutor#begriffe-zuordnen)

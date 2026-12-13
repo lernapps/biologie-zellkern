@@ -57,7 +57,7 @@ Bild: Zeichnung einer DNA-Leiter, gerade gezogen: links und rechts je ein grauer
 
 - **Zucker-Phosphat-Strang: zwei lange Ketten außen.** Zucker (Fünfecke im Bild) und Phosphat (Kugeln) wechseln sich ab wie die Glieder einer Kette. Die Kette trägt die Basen in fester Reihe. *Warum so?* Die Glieder sind fest verbunden, darum bricht der Strang nicht leicht. Die Basen hängen innen und sind geschützt.
 - **Basen: vier Sorten, A, T, G und C, nach innen gerichtet.** Sie sind die Buchstaben der Anleitung. Die Reihenfolge der Basen ist die Erbinformation. *Warum so?* Aus vier Buchstaben lassen sich in langer Reihe unvorstellbar viele Texte schreiben.
-- **Basenpaar: zwei Basen gegenüber, die zusammen passen.** A passt nur zu T, G passt nur zu C. A und G sind große Basen, im Modell lange Plättchen, T und C kleine, im Modell kurze. Ein großes und ein kleines füllen genau den Platz zwischen den Strängen. Zwei große wären zu breit, zwei kleine ließen eine Lücke. Im Modell zeigen Zapfen und Kerben, dass nur dieses Paar ineinander greift: A hat einen Zapfen und T eine Kerbe, G hat zwei Zapfen und C zwei Kerben. In der echten DNA halten Verbindungen die Partner zusammen, bei A–T zwei und bei G–C drei. Darum passt A nicht zu C, obwohl beide zusammen die richtige Größe hätten. *Folge:* Im Doppelstrang gibt es so viele A wie T und so viele G wie C.
+- **Basenpaar: zwei Basen gegenüber, die zusammen passen.** A passt nur zu T, G passt nur zu C. A und G sind große Basen, im Modell lange Plättchen, T und C kleine, im Modell kurze. Ein großes und ein kleines füllen genau den Platz zwischen den Strängen. Zwei große wären zu breit, zwei kleine ließen eine Lücke. Im Modell zeigen Zapfen und Kerben, dass nur dieses Paar ineinander greift: A hat einen Zapfen und T eine Kerbe, G hat zwei Zapfen und C zwei Kerben. In der echten DNA halten Verbindungen (Wasserstoffbrücken) die Partner zusammen, bei A–T zwei und bei G–C drei. Das Modell vereinfacht sie. Darum passt A nicht zu C, obwohl beide zusammen die richtige Größe hätten. *Folge:* Im Doppelstrang gibt es so viele A wie T und so viele G wie C.
 - **Doppelhelix: die Leiter ist wie eine Schraube verdreht.** *Warum so?* Die Basen liegen innen wie ein Stapel Münzen übereinander und sind vom Wasser der Zelle abgeschirmt. Das macht die Leiter stabil.
 - **Kopieren: Jeder Strang bestimmt seinen Gegenstrang.** *Warum?* Jede Base hat nur einen Partner, darum ist zu einem Strang der zweite festgelegt. Bevor sich eine Zelle teilt, trennen sich die Stränge, und an jeden wird ein neuer Gegenstrang gebaut. So entstehen zwei gleiche Doppelstränge, je mit einem alten und einem neuen Strang.
 
@@ -225,13 +225,13 @@ Nr. | strand | Lösung | F1 | F2 | F3 | F4
 
 ### Aufgabe messung-pruefen
 
-- Aufgabe: Mia misst in einer Probe Doppelstrang-DNA aus einem Zellkern: 25 % A, 25 % T, 30 % G und 20 % C. Die vier Werte ergeben 100 %. Sie vermutet einen Messfehler. Warum?
+- Aufgabe: Mia hat drei Proben gemessen (Anteile der Basen in Prozent). Eine stammt nicht aus Doppelstrang-DNA. Welche, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Anteile von G und C sind verschieden, obwohl beide Partner sind. – Jedes G hat ein C als Partner, darum müssten beide gleich viel Prozent haben.
-  - ✗ Die Anteile von A und T sind gleich. Das ist bei einer Doppelhelix nie der Fall. – A paart mit T, darum sind beide gleich viele. Das ist gerade richtig.
-  - ✗ Die vier Werte ergeben zusammen nicht 100 %. – 25 + 25 + 30 + 20 ergibt 100. Die Summe stimmt, der Fehler liegt woanders.
-  - ✗ Es gibt keinen Fehler, weil die Anteile frei gewählt sein können. – Die Anteile sind nicht frei: Partner kommen gleich oft vor.
-- Lösung: Die Anteile von G und C sind verschieden, obwohl beide Partner sind.
-- Erklärung: G und C müssten gleich viel sein.
+  - ✗ Probe 2, weil A und G verschieden sind. – A und G sind verschiedene Paare, ihre Anteile dürfen verschieden sein.
+  - ✗ Probe 3, weil die Werte nicht auf 100 % kommen. – 22 + 22 + 28 + 28 ergibt 100. Die Summe stimmt.
+  - ✓ Probe 1, weil G und C nicht gleich sind. – Jedes G hat ein C als Partner, darum müssten beide gleich viel sein.
+  - ✗ Alle drei, weil A und G in einer Doppelhelix gleich sein müssen. – A paart mit T und G mit C. Nur Partner sind gleich häufig.
+- Lösung: Probe 1, weil G und C nicht gleich sind.
+- Erklärung: Bei G und C müssten die Anteile gleich sein.
 - Link: [../?via=tutor#messung-pruefen](../?via=tutor#messung-pruefen)

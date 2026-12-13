@@ -56,7 +56,7 @@ Ein **Zellzyklus** ist die Zeit von einer Teilung bis zur nächsten. Er hat zwei
 - In der **Metaphase** ordnen sich die Chromosomen in der Mitte der Zelle an, in der Äquatorialebene. *Warum?* So liegt zu jeder Seite genau eine Chromatide jedes Chromosoms.
 - In der **Anaphase** ziehen die Spindelfasern die Schwesterchromatiden am Zentromer auseinander. Jede Chromatide ist jetzt ein eigenes Chromosom und wandert zu einem Pol der Zelle.
 - In der **Telophase** bilden sich um beide Gruppen neue Kernhüllen, die Chromosomen entspannen sich wieder.
-- **Zytokinese: Die Zelle schnürt sich durch.** Es entstehen zwei **Tochterzellen**. Jede hat einen Kern mit allen Chromosomen. Sie sind **erbgleich**, weil jede Chromatide eine genaue Kopie ist.
+- **Zytokinese: Die Zelle teilt sich in zwei.** Tierzellen schnüren sich durch, Pflanzenzellen bauen in der Mitte eine neue Zellwand ein. Es entstehen zwei **Tochterzellen**. Jede hat einen Kern mit allen Chromosomen. Sie sind **erbgleich**, weil jede Chromatide eine genaue Kopie ist.
 - Merk dir: **Die Mitose halbiert die Zahl der Chromosomen nicht.** Verdoppelt wird die DNA vorher in der S-Phase, nicht in der Mitose.
 
 ### Die Phasen durchlaufen
@@ -79,6 +79,8 @@ Interaktiv: Sechs Phasen der Mitose an einer Modellzelle mit vier Chromosomen: 1
 
 - Aufgabe `tochterzellen` (unten)
 
+- Aufgabe `anaphase-zahl` (unten)
+
 - Aufgabe `zaehlen-anaphase` (unten)
 
 - Aufgabe `dauer` (unten)
@@ -90,7 +92,7 @@ Interaktiv: Sechs Phasen der Mitose an einer Modellzelle mit vier Chromosomen: 1
 - Aufgabe: Bestimme die Phase der drei Zellen. Alle drei kommen aus demselben Präparat der Zwiebelwurzel. Eine Phase passt zu keiner Zelle.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: 1 – Anaphase; 2 – Prophase; 3 – Metaphase
-- Erklärung: Prophase: Chromosomen als Knäuel, keine Kernhülle. Metaphase: alle Chromosomen als Band in der Mitte. Anaphase: zwei Gruppen entfernen sich. Telophase wäre erst, wenn sich neue Kerne bilden.
+- Erklärung: Prophase: Chromosomen als Knäuel, keine Kernhülle. Metaphase: alle Chromosomen als Band in der Mitte. Anaphase: zwei Gruppen entfernen sich. Interphase: runder Kern, keine Stäbchen.
 - Link: [../?via=tutor#phasen-bestimmen](../?via=tutor#phasen-bestimmen)
 
 ### Aufgabe tochterzellen
@@ -103,6 +105,18 @@ Interaktiv: Sechs Phasen der Mitose an einer Modellzelle mit vier Chromosomen: 1
   - 23: 23 hat jede Keimzelle. Bei der Mitose bleibt die Zahl gleich, weil die kopierten Chromatiden auf beide Zellen verteilt werden.
   - 92: 92 Chromatiden gibt es nur in der Mutterzelle vor der Teilung. Jede Tochterzelle bekommt die Hälfte davon, 92 geteilt durch 2.
 - Link: [../?via=tutor#tochterzellen](../?via=tutor#tochterzellen)
+
+### Aufgabe anaphase-zahl
+
+- Aufgabe: Eine menschliche Hautzelle mit 46 Chromosomen ist in der späten Anaphase. Die beiden Chromosomengruppen liegen an den Polen, die Zelle ist noch nicht durchgeteilt. Wie viele Chromosomen liegen in der Zelle insgesamt?
+- Antwortformat: eine Zahl eintippen
+- Lösung: 92
+- Erklärung: In der Anaphase werden die 46 Zwei-Chromatid-Chromosomen getrennt. Jede der 92 Chromatiden ist nun ein eigenes Chromosom: 2 · 46 = 92.
+- Typische Fehler und was die App sagt:
+  - 46: 46 Chromosomen hat jede Tochterzelle später. Jetzt liegen noch beide Gruppen in einer Zelle, jede mit 46.
+  - 184: Du hast zweimal verdoppelt. Aus den 92 Chromatiden vor der Anaphase sind jetzt 92 Chromosomen geworden.
+  - 23: 23 Chromosomen hat eine Keimzelle. Hier teilt sich eine Körperzelle.
+- Link: [../?via=tutor#anaphase-zahl](../?via=tutor#anaphase-zahl)
 
 ### Aufgabe zaehlen-anaphase
 
@@ -131,10 +145,10 @@ Interaktiv: Sechs Phasen der Mitose an einer Modellzelle mit vier Chromosomen: 1
 - Aufgabe: Bei einer Zelle fällt die S-Phase aus, die DNA wird nicht kopiert, die Zelle teilt sich aber trotzdem. Was ist die Folge?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Tochterzellen bekommen zusammen nur so viel DNA wie die Mutterzelle. – Ohne Kopie gibt es nur einen Satz Chromatiden, der auf zwei Zellen verteilt wird.
+  - ✓ Jede Tochterzelle bekommt nur etwa die Hälfte der nötigen DNA. – Ohne Kopie gibt es nur einen Satz Chromatiden, der auf zwei Zellen verteilt wird.
   - ✗ Die Zelle teilt sich nicht, weil die Kernhülle ohne kopierte DNA nicht aufgeht. – Auch ohne Kopie kann die Teilung beginnen. Das Problem zeigt sich erst bei der Verteilung.
   - ✗ Beide Tochterzellen haben jeweils doppelt so viel DNA, weil zwei Zellen entstehen. – Es gibt gar keine zusätzliche DNA, die verteilt werden könnte.
   - ✗ Nichts, denn die fehlende Kopie der DNA wird in der Anaphase einfach nachgebildet. – Kopiert wird nur in der S-Phase der Interphase, nicht während der Mitose.
-- Lösung: Die Tochterzellen bekommen zusammen nur so viel DNA wie die Mutterzelle.
+- Lösung: Jede Tochterzelle bekommt nur etwa die Hälfte der nötigen DNA.
 - Erklärung: Die DNA muss vor der Teilung kopiert sein, damit jede Tochterzelle einen vollständigen Satz bekommt.
 - Link: [../?via=tutor#ohne-kopieren](../?via=tutor#ohne-kopieren)
