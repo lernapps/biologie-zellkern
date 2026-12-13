@@ -11,11 +11,11 @@ blocks:
         text: |
           Nach dieser Seite kannst du mit einem Modell erklären, wie die Erbinformation in der DNA gespeichert ist. Die Klasse 9b von Herrn Okafor baut dazu ein DNA-Modell. Du baust mit.
 
-          Der **Zellkern** ist eine Kugel von etwa 6 µm Durchmesser. In ihm liegt die Bauanleitung der Zelle. Sie ist ein Faden, der nur etwa 2 nm dick ist. Ein Nanometer (nm) ist ein Tausendstel Mikrometer. Das Lichtmikroskop zeigt das nicht mehr, darum nutzt man Modelle.
+          Der **Zellkern** ist eine Kugel von etwa 5 µm bis 10 µm Durchmesser. In ihm liegt die Bauanleitung der Zelle. Sie ist ein Faden, der nur etwa 2 nm dick ist. Ein Nanometer (nm) ist ein Tausendstel Mikrometer. Das Lichtmikroskop zeigt das nicht mehr, darum nutzt man Modelle.
       - type: figure
         image: images/zoom-leiste-nm.svg
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange, blass), Millimeter (blau, blass), Mikrometer (violett, blass) und Nanometer (grün, hervorgehoben, mit Zeiger darüber)."
-        caption: "Die Größenleiste. Der Zeiger steht jetzt auf nm: so klein ist die Breite der DNA. Jeder Abschnitt ist tausendmal kleiner als der davor."
+        caption: "Die Größenleiste. Der Zeiger steht jetzt auf nm: so klein ist die Breite der DNA. Von Millimeter zu Mikrometer und von Mikrometer zu Nanometer wird es jeweils tausendmal kleiner."
         source: eigene Zeichnung
         author: Oliver Jägle
         licence: CC-BY-SA-4.0
@@ -37,8 +37,8 @@ blocks:
         text: |
           - **Zucker-Phosphat-Strang: zwei lange Ketten außen.** Zucker und Phosphat wechseln sich ab wie die Glieder einer Kette. Die Kette trägt die Basen in fester Reihe. *Warum so?* Die Glieder sind fest verbunden, darum bricht der Strang nicht leicht. Die Basen hängen innen und sind geschützt.
           - **Basen: vier Sorten, A, T, G und C, nach innen gerichtet.** Sie sind die Buchstaben der Anleitung. Die Reihenfolge der Basen ist die Erbinformation. *Warum so?* Aus vier Buchstaben lassen sich in langer Reihe unvorstellbar viele Texte schreiben.
-          - **Basenpaar: zwei Basen gegenüber, die zusammen passen.** A passt nur zu T, G passt nur zu C. A und G sind große Basen, T und C kleine. Ein großes und ein kleines füllen genau den Platz zwischen den Strängen. Zwei große wären zu breit, zwei kleine ließen eine Lücke. *Folge:* Im Doppelstrang gibt es so viele A wie T und so viele G wie C.
-          - **Doppelhelix: die Leiter ist wie eine Schraube verdreht.** Dadurch liegt sie dicht gepackt, die Basen sind von den Strängen umhüllt.
+          - **Basenpaar: zwei Basen gegenüber, die zusammen passen.** A passt nur zu T, G passt nur zu C. A und G sind große Basen, T und C kleine. Ein großes und ein kleines füllen genau den Platz zwischen den Strängen. Zwei große wären zu breit, zwei kleine ließen eine Lücke. Außerdem haben die Partner Zapfen und Kerben, die nur bei diesem Paar ineinander greifen: A–T mit zwei, G–C mit drei Verbindungen. Darum passt A nicht zu C, obwohl beide zusammen die richtige Größe hätten. *Folge:* Im Doppelstrang gibt es so viele A wie T und so viele G wie C.
+          - **Doppelhelix: die Leiter ist wie eine Schraube verdreht.** *Warum so?* Die Basen liegen innen wie ein Stapel Münzen übereinander und sind vom Wasser der Zelle abgeschirmt. Das macht die Leiter stabil.
           - **Kopieren: Jeder Strang bestimmt seinen Gegenstrang.** *Warum?* Jede Base hat nur einen Partner, darum ist zu einem Strang der zweite festgelegt. Vor einer Zellteilung trennen sich die Stränge, und an jeden wird ein neuer Gegenstrang gebaut. So entstehen zwei gleiche Doppelstränge, je mit einem alten und einem neuen Strang.
       - type: definition
         term: DNA
@@ -108,65 +108,81 @@ blocks:
         explanation: "28 % A und 28 % T, übrig bleiben 44 %. Davon sind je die Hälfte G und C."
       - type: single-choice
         id: fehler-finden
-        text: "Tarik hat zum Strang GATTCA den Gegenstrang CTAAGA gebaut. Er sagt: „Fertig, passt.“ Wo steckt ein Fehler?"
+        text: "Tarik hat zum Strang GATTCA den Gegenstrang CTCAGT gebaut. Er sagt: „Fertig, passt.“ Wo steckt ein Fehler?"
         options:
-          - text: "Platz 6: Dort steht A gegenüber von A."
+          - text: "Platz 1: G und C passen nicht zusammen."
+            correct: false
+            info: "G und C sind ein Paar. Platz 1 ist in Ordnung."
+          - text: "Platz 3: T und C sind beide klein, dort bleibt eine Lücke."
             correct: true
-            info: "Zu A gehört T. Zwei A sind beide große Basen und greifen nicht ineinander."
-          - text: "Platz 2: Dort steht T gegenüber von A."
+            info: "Zu T gehört A. Zwei kleine Basen füllen den Platz zwischen den Strängen nicht aus."
+          - text: "Platz 5: C und G passen nicht zusammen."
             correct: false
-            info: "A und T sind ein Paar. Platz 2 ist in Ordnung."
-          - text: "Es gibt keinen Fehler, ein Gegenstrang darf dieselben Buchstaben wie der Strang haben."
+            info: "C und G sind ein Paar. Auch Platz 5 ist in Ordnung."
+          - text: "Es gibt keinen Fehler, denn ein Gegenstrang darf andere Buchstaben haben."
             correct: false
-            info: "Gleiche Buchstaben gegenüber gibt es nur, wenn ein Fehler vorliegt: Jede Base hat genau einen Partner."
-          - text: "Platz 4: Dort steht A gegenüber von T."
-            correct: false
-            info: "T und A sind ein Paar. Auch Platz 4 ist in Ordnung."
-        explanation: "Richtig wäre CTAAGT: Nur der letzte Platz weicht ab."
+            info: "Andere Buchstaben allein genügen nicht. Jede Base hat genau einen Partner."
+        explanation: "Richtig wäre CTAAGT. Nur an Platz 3 steht der falsche Partner."
       - type: single-choice
         id: zwei-a
-        text: "Karim baut ein Modell der DNA und steckt an einer Sprosse zwei Basen A gegenüber voneinander ein. Was ist die Folge?"
+        text: "Karim steckt in seinem Modell ein A gegenüber von C ein. Beide Teile haben zusammen genau die Größe, die zwischen die Stränge passt. Er sagt: „Das passt.“ Was stimmt daran nicht?"
         options:
-          - text: "Nichts, denn A passt zu jeder Base."
-            correct: false
-            info: "A passt nur zu T. Das liegt an der Form und der Größe der Basen."
-          - text: "Die Sprosse ist zu breit, weil zwei große Basen mehr Platz brauchen als zwischen den Strängen ist."
+          - text: "Die Größe stimmt, aber Zapfen und Kerben greifen nur bei A mit T und G mit C ineinander."
             correct: true
-            info: "Ein großes und ein kleines Teil füllen den Platz genau. Zwei große sind zusammen zu breit."
-          - text: "Die Sprosse ist zu schmal, weil A kleiner ist als T."
+            info: "Die Größe ist nur die halbe Regel. Dazu müssen die Verbindungsstellen der beiden Basen zueinander passen."
+          - text: "A ist zu groß, es passt nur zu einem anderen großen Teil."
             correct: false
-            info: "A ist größer als T. Darum passen zwei A nicht an dieselbe Sprosse."
-          - text: "Der Zucker-Phosphat-Strang bricht an dieser Stelle."
+            info: "Zwei große Basen wären zusammen zu breit. A braucht ein kleines Gegenstück."
+          - text: "C darf nur am Anfang des Strangs stehen, nicht in der Mitte."
             correct: false
-            info: "Der Strang besteht aus festen Gliedern. Das Problem liegt bei der Sprosse, nicht im Strang."
-        explanation: "Der Abstand ist für ein großes und ein kleines Teil gebaut."
+            info: "Jede Base kann an jedem Platz stehen. Entscheidend ist ihr Partner."
+          - text: "Nichts, denn Basen gleicher Größe lassen sich beliebig mischen."
+            correct: false
+            info: "Es kommt nicht nur auf die Größe an, sondern auch auf die Form der Verbindungsstellen."
+        explanation: "Das Paar muss in Größe und Form zusammenpassen. Das gibt es nur bei A mit T und G mit C."
       - type: single-choice
         id: kopie-erklaeren
-        text: "Warum kann die Zelle zu einem Strang der DNA einen zweiten, passenden Strang bauen?"
+        text: "Vor einer Zellteilung färbt ein Forscher die beiden Stränge einer Doppelhelix rot, sie gelten als alt. Dann kopiert die Zelle die DNA, es entstehen zwei Doppelhelices aus neu gebauten Strängen und den alten. Was findet er?"
         options:
-          - text: "Weil beide Stränge dieselbe Basenfolge haben und die Zelle sie nur abschreibt."
+          - text: "Eine Doppelhelix hat zwei rote Stränge, die andere keinen."
             correct: false
-            info: "Die beiden Stränge haben nicht dieselbe Folge: Gegenüber von A steht T, gegenüber von G steht C."
-          - text: "Weil jede Base nur einen Partner hat, ist der neue Strang durch den alten festgelegt."
+            info: "So würde die Zelle die alte Doppelhelix unverändert lassen und eine ganz neue bauen. Beim Kopieren trennen sich aber die Stränge, und jeder bekommt einen neuen Partner."
+          - text: "Jede der beiden Doppelhelices hat einen roten und einen neuen Strang."
             correct: true
-            info: "Der alte Strang gibt Platz für Platz vor, welche Base gegenüber stehen muss."
-          - text: "Weil der Zucker-Phosphat-Strang die Basenfolge vorgibt."
+            info: "Jeder alte Strang dient als Vorlage und bekommt einen neu gebauten Gegenstrang."
+          - text: "Beide Doppelhelices haben zwei neue Stränge, die alten sind verschwunden."
             correct: false
-            info: "Zucker und Phosphat wiederholen sich immer gleich. Die Information steckt in den Basen."
-          - text: "Weil das Zellplasma für jede Basenfolge eine fertige Kopie bereithält."
+            info: "Die alten Stränge werden nicht abgebaut. Sie bleiben als Vorlage in den neuen Doppelsträngen."
+          - text: "Beide Doppelhelices haben zwei rote Stränge."
             correct: false
-            info: "Es gibt keine Kopien im Vorrat. Die Zelle baut den Strang Base für Base neu."
-        explanation: "Jede Base hat einen Partner, darum ist der Gegenstrang festgelegt."
+            info: "Es gibt nur zwei alte Stränge, und jede Doppelhelix hat nur zwei Stränge: Das würde vier alte brauchen."
+        explanation: "Jeder alte Strang bestimmt seinen Gegenstrang. Darum besteht jede neue Doppelhelix aus einem alten und einem neuen Strang."
       - type: number
         id: viele-folgen
-        text: "Ein DNA-Stück hat nur vier Plätze für Basen auf einem Strang. Wie viele verschiedene Basenfolgen sind möglich, wenn jeder Platz A, T, G oder C sein darf?"
-        answer: 256
+        text: "Wie viele Basenplätze braucht ein Strangstück mindestens, damit mehr als 1000 verschiedene Basenfolgen möglich sind? Jeder Platz darf A, T, G oder C sein."
+        answer: 5
         tolerance: 0
         mistakes:
-          - { answer: 16, message: "Das sind 4 mal 4. Du hast nur zwei Plätze gezählt." }
+          - { answer: 4, message: "Vier Plätze ergeben 4 · 4 · 4 · 4 = 256 Folgen. Das sind noch keine 1000." }
           - {
-              answer: 24,
-              message: "Das wäre es, wenn jede Base nur einmal vorkommen dürfte. Hier darf eine Base mehrfach stehen.",
+              answer: 250,
+              message: "Du hast 1000 durch 4 geteilt. Jeder zusätzliche Platz vervierfacht die Zahl der Folgen, er addiert nicht 4.",
             }
-          - { answer: 64, message: "Das sind drei Plätze: 4 mal 4 mal 4." }
-        explanation: "Jeder der vier Plätze hat vier Möglichkeiten: 4 · 4 · 4 · 4 = 256."
+        explanation: "Bei 5 Plätzen sind es 4 · 4 · 4 · 4 · 4 = 1024 Folgen. Jeder Platz vervierfacht die Möglichkeiten."
+      - type: single-choice
+        id: messung-pruefen
+        text: "Mia misst in zwei Proben von Doppelstrang-DNA aus Zellkernen die Anteile der Basen. Probe X: 21 % A und 29 % G. Probe Y: 30 % A und 20 % T. Bei einer Probe ist ein Messfehler sicher. Welche Aussage stimmt?"
+        options:
+          - text: "Bei Probe Y: In Doppelstrang-DNA müssten A und T gleich viele sein."
+            correct: true
+            info: "A paart nur mit T, darum gibt es genau so viele A wie T. 30 % und 20 % passen nicht zusammen."
+          - text: "Bei Probe X: G müsste genau so viel sein wie A."
+            correct: false
+            info: "A paart mit T, nicht mit G. G und C sind dagegen gleich viele, das kann man hier nicht prüfen."
+          - text: "Bei beiden Proben, denn die Anteile von A und G müssten gleich sein."
+            correct: false
+            info: "A und G sind verschiedene Paare, ihre Anteile dürfen verschieden sein."
+          - text: "Bei keiner Probe, denn die Anteile der Basen dürfen beliebig sein."
+            correct: false
+            info: "Weil jede Base nur einen Partner hat, sind die Anteile von A und T und von G und C gleich."
+        explanation: "Aus der Paarung folgt: A gleich T und G gleich C. Probe Y verletzt das."

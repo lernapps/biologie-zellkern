@@ -8,19 +8,19 @@ blocks:
       Kannst du das schon? **Tierzelle und Pflanzenzelle:** Ich kann Tier- und Pflanzenzellen an Zellmembran, Zellplasma,
       Zellkern, Zellwand, Vakuole und Chloroplasten unterscheiden.
 
-      Für dieses Kapitel brauchst du vor allem den **Zellkern**: eine Kugel mit eigener Hülle mitten in der Zelle. In ihm
+      Für dieses Kapitel brauchst du vor allem den **Zellkern**: eine Kugel mit eigener Hülle in der Zelle. In ihm
       liegt die Bauanleitung der Zelle, die Erbinformation. Das Kapitel zeigt, wie diese Anleitung gebaut ist.
   - type: self-test
-    question: In welchem Teil einer Pflanzenzelle liegt die Erbinformation?
+    question: "Lena sagt: „Die Erbinformation liegt im Zellplasma, dort passiert in der Zelle das meiste.“ Was stimmt?"
     options:
-      - text: Im Zellkern
+      - text: Die Erbinformation liegt im Zellkern, nicht frei im Zellplasma.
         correct: true
-        info: Der Zellkern enthält die Erbinformation, die Bauanleitung der Zelle.
-      - text: In der Vakuole
+        info: "Der Zellkern mit seiner Hülle enthält die Erbinformation."
+      - text: Lena hat recht, im Zellplasma liegt die Erbinformation.
         correct: false
-        info: Die Vakuole speichert Wasser und gelöste Stoffe, nicht die Erbinformation.
-      - text: In der Zellwand
+        info: "Im Zellplasma laufen viele Vorgänge ab, die Erbinformation liegt aber im Zellkern."
+      - text: Die Erbinformation liegt in der Zellwand.
         correct: false
-        info: Die Zellwand stützt die Zelle von außen und trägt keine Erbinformation.
+        info: "Die Zellwand stützt die Zelle von außen."
     right: Genau, die Erbinformation liegt im Zellkern.
     wrong: "Schau noch einmal in die Wiederholung: Die Erbinformation liegt im Zellkern."
