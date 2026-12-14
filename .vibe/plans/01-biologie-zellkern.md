@@ -246,23 +246,43 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen
+- [x] (skipped: Merge und Veröffentlichen machen Mensch und Orchestrator, nicht diese Session) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
-<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
+Entwurf für `entries/biologie-zellkern.yaml` in lernapps/apps. `commit` ist ein Platzhalter und wird vom Orchestrator beim Eintragen durch die volle Id des veröffentlichten Commits ersetzt. Die Seitenliste kommt aus `lernapps-pages.json` des Builds.
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Im Zellkern: DNA, Chromosomen und Zellteilung"
+subject: biologie
+strand: biologie/zellen
+grades: [9, 10]
+summary: >-
+  Du baust ein Modell der DNA, wickelst sie zum Chromosom auf und schiebst Chromosomen durch die Phasen der Mitose und der Meiose.
+  Dazu gibt es Mikrofotos von der Zwiebelwurzel, ein 3D-Modell und Übungen mit Rückmeldung.
+url: https://lernapps.net/biologie-zellkern/
+keywords: [DNA, Chromosomen, Mitose, Meiose, Zellteilung, Zellkern, Erbinformation, Klasse 10]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-zellkern
+commit: "0000000000000000000000000000000000000000"
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
@@ -273,10 +293,16 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+Zuletzt abgeschlossen: Commit (Aufgaben bis zum Katalogentwurf). Checkpoints bestanden: Recherche, Plan, Musterseite, Veröffentlichen (Ja des Menschen über den Orchestrator am 2026-12-14). Merge, Katalogeintrag und Schließen des Issues macht der Orchestrator.
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+4 Nachrichten des Orchestrators nach der Planbestätigung: Musterseite (Ja, Zoom-Leiste von #414, Quelle Kerngröße, Gruppe Basenpaare, kürzere Rückmeldungen), Veröffentlichen (Quellen für Zellplatte, Polkörper, Fruchtfliege; Lizenz Karyotyp), Ja zum Veröffentlichen mit den Schritten bis zum Katalogentwurf, dazu der Hinweis auf die neue Figurengruppe vor der Bestätigung.
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+(guess) Alter der Figuren 14 oder 15 und Geschwister Ida und Karim; (guess) Mitose-Dauer 3 h in der Rechenaufgabe, mit „erfunden“ gekennzeichnet; (guess) Kerngröße 5 bis 16 µm nach DocCheck; (guess) Beschriftung der Packungsstufen ohne Größenangaben; (guess) Kapitelschnitt: Wiederholung von Befruchtung als Recap statt eigener Seite; (guess) Zoom als Figur statt Komponente MikroskopZoom; Mikrofotos ohne Maßstab, weil die Quelle keinen nennt; Commons drosselte (429), Dateien kamen von upload.wikimedia.org.
