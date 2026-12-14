@@ -1,0 +1,200 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das DNA-Modell
+description: "Mit einem einfachen Modell erklären, wie die Erbinformation in der DNA gespeichert ist."
+competencies: [dna-modell]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie ist die Bauanleitung gebaut?
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du mit einem Modell erklären, wie die Erbinformation in der DNA gespeichert ist. Die Klasse 9b von Herrn Okafor baut dazu ein DNA-Modell. Du baust mit.
+
+          Der **Zellkern** ist eine Kugel von meist 5 µm bis 16 µm Durchmesser. In ihm liegt die Bauanleitung der Zelle. Sie ist ein Faden, der nur etwa 2 nm dick ist. Ein Nanometer (nm) ist ein Tausendstel Mikrometer. Das Lichtmikroskop zeigt das nicht mehr, darum nutzt man Modelle.
+      - type: figure
+        image: images/zoom-leiste-nm.svg
+        alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange, blass), Millimeter (blau, blass), Mikrometer (violett, blass) und Nanometer (grün, hervorgehoben, mit Zeiger darüber)."
+        caption: "Die Größenleiste von links nach rechts: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hier liegt der Zellkern) und Nanometer (grün). Der Zeiger zeigt auf nm: So fein ist die Breite der DNA. Von Millimeter zu Mikrometer und von Mikrometer zu Nanometer wird es jeweils tausendmal kleiner."
+        source: "eigene Zeichnung, abgeleitet von zoom-leiste-um.svg aus biologie-zelle (#403); die Datei kommt aus biologie-immunsystem (#414), damit alle Apps dieselbe haben"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: bau
+    title: "Aufbau der DNA: Teile, Aufgaben, Gründe"
+    blocks:
+      - type: text
+        text: |
+          DNA ist die Abkürzung für Desoxyribonukleinsäure. Stell sie dir als verdrehte Strickleiter vor. Das Bild zeigt sie gerade gezogen, die Farben stehen unter dem Bild.
+      - type: figure
+        image: images/dna-leiter.svg
+        alt: "Zeichnung einer DNA-Leiter, gerade gezogen: links und rechts je ein grauer Strang aus Kugeln (Phosphat) und Fünfecken (Zucker), dazwischen sechs Sprossen aus je zwei farbigen Plättchen. Orange und blau sowie grün und violett greifen ineinander."
+        caption: "Die DNA als gerade Leiter: zwei Stränge außen, Basenpaare als Sprossen. Die Farben der Basen: orange A, blau T, grün G, violett C. Fünfecke sind Zucker, Kugeln Phosphat."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      # reading-text
+      - type: text
+        text: |
+          - **Zucker-Phosphat-Strang: zwei lange Ketten außen.** Zucker (Fünfecke im Bild) und Phosphat (Kugeln) wechseln sich ab wie die Glieder einer Kette. Die Kette trägt die Basen in fester Reihe. *Warum so?* Die Glieder sind fest verbunden, darum bricht der Strang nicht leicht. Die Basen hängen innen und sind geschützt.
+          - **Basen: vier Sorten, A, T, G und C, nach innen gerichtet.** Sie sind die Buchstaben der Anleitung. Die Reihenfolge der Basen ist die Erbinformation. *Warum so?* Aus vier Buchstaben lassen sich in langer Reihe unvorstellbar viele Texte schreiben.
+          - **Basenpaar: zwei Basen gegenüber, die zusammen passen.** A passt nur zu T, G passt nur zu C. A und G sind große Basen, im Modell lange Plättchen, T und C kleine, im Modell kurze. Ein großes und ein kleines füllen genau den Platz zwischen den Strängen. Zwei große wären zu breit, zwei kleine ließen eine Lücke. Im Modell zeigen Zapfen und Kerben, dass nur dieses Paar ineinander greift: A hat einen Zapfen und T eine Kerbe, G hat zwei Zapfen und C zwei Kerben. In der echten DNA halten Verbindungen (Wasserstoffbrücken) die Partner zusammen, bei A–T zwei und bei G–C drei. Das Modell vereinfacht sie. Darum passt A nicht zu C, obwohl beide zusammen die richtige Größe hätten. *Folge:* Im Doppelstrang gibt es so viele A wie T und so viele G wie C.
+          - **Doppelhelix: die Leiter ist wie eine Schraube verdreht.** *Warum so?* Die Basen liegen innen wie ein Stapel Münzen übereinander und sind vom Wasser der Zelle abgeschirmt. Das macht die Leiter stabil.
+          - **Kopieren: Jeder Strang bestimmt seinen Gegenstrang.** *Warum?* Jede Base hat nur einen Partner, darum ist zu einem Strang der zweite festgelegt. Bevor sich eine Zelle teilt, trennen sich die Stränge, und an jeden wird ein neuer Gegenstrang gebaut. So entstehen zwei gleiche Doppelstränge, je mit einem alten und einem neuen Strang.
+  - type: section
+    id: modell
+    title: Das Modell drehen
+    blocks:
+      - type: text
+        text: "Lade das Modell und dreh es. Suche ein Basenpaar mit orangem und blauem Plättchen (A–T) und eines mit grünem und violettem Plättchen (G–C). Zähle die Stege dazwischen. Blende die Basenpaare aus: Dann bleiben nur die beiden Stränge."
+      - type: labelled-figure
+        image: images/dna-3d-poster.jpg
+        model: models/dna-doppelhelix.glb
+        alt: "Modell einer DNA-Doppelhelix, die Achse steht senkrecht. Zwei graue Stränge winden sich umeinander, dazwischen liegen zehn Basenpaare aus farbigen Plättchen. Marken: 1 Strang 1, 2 Strang 2, 3 alle Basenpaare, 4 ein einzelnes Basenpaar G-C."
+        caption: "Modell der Doppelhelix mit zehn Basenpaaren. Lade das Modell, dann kannst du es drehen. Orange ist A, blau T, grün G und violett C."
+        legend: true
+        labels:
+          - { marker: "1", x: 68.4, y: 50.5, node: Strang_1, text: Strang 1 }
+          - { marker: "2", x: 32.4, y: 43.8, node: Strang_2, text: Strang 2 }
+          - { marker: "3", x: 51.4, y: 82.1, node: Basenpaare, text: "Alle Basenpaare" }
+          - { marker: "4", x: 49.7, y: 68.1, node: Basenpaar_3, text: "Ein Basenpaar (G–C)" }
+        source: "eigenes 3D-Modell (src/models/dna-doppelhelix.glb), Poster vorgerendert"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: DNA
+        explanation: Das Molekül, in dem die Erbinformation steht. Es besteht aus zwei Strängen, die zur Doppelhelix verdreht sind.
+      - type: definition
+        term: Basenpaar
+        explanation: Zwei Basen, die sich gegenüberliegen und zusammenpassen, A mit T und G mit C. Die Basenpaare sind die Sprossen der Leiter.
+      - type: definition
+        term: Doppelhelix
+        explanation: Die verdrehte Form der DNA, zwei Stränge, die sich wie bei einer Schraube umeinander winden.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: gegenstrang-bauen
+        component: DnaBausatz
+        props:
+          task: "Die 9b hat diesen Strang: {strand}. Setze an jedem Platz die passende Base des Gegenstrangs ein."
+          place: "Platz {n}, gegenüber von {base}"
+          choose: "Base {base} an Platz {n}"
+          joinLabel: Zusammenstecken
+          separateLabel: Auseinandernehmen
+          resetLabel: Alle Basen wieder entfernen
+          allFit: Alle Teile greifen ineinander.
+          someGap: "Es gibt noch Lücken: Nicht alle Teile greifen ineinander."
+          someEmpty: Es fehlt noch an mindestens einem Platz eine Base.
+          shapes:
+            [
+              lange Platte mit einem Zapfen,
+              kurze Platte mit einer Kerbe,
+              lange Platte mit zwei Zapfen,
+              kurze Platte mit zwei Kerben,
+            ]
+          mistakes:
+            - "Du hast den Strang abgeschrieben. Gegenüber steht aber nicht dieselbe Base, sondern ihr Partner."
+            - "Du hast A mit G und T mit C gepaart. Das sind zwei große Basen oder zwei kleine, sie füllen den Platz zwischen den Strängen nicht richtig."
+            - "Du hast A mit C und G mit T gepaart. Die Partner hängen nicht von der Reihenfolge im Alphabet ab, sondern davon, welche Teile ineinander greifen."
+            - "Die Partner stimmen, aber die Reihenfolge ist umgedreht. Hier gehört an jeden Platz der Partner der Base, die direkt gegenüber steht."
+        examples:
+          accepted:
+            - { answer: "CTCGGA", seed: 1 }
+          rejected:
+            - { answer: "GAGCCT", seed: 1 }
+            - { answer: "AGGCTC", seed: 1 }
+      - type: number
+        id: anteil-g
+        text: "Lena misst in einem Stück Doppelstrang-DNA aus einem Zellkern: 28 % aller Basen sind A. Wie viel Prozent der Basen sind G?"
+        answer: 22
+        tolerance: 0
+        unit: "%"
+        mistakes:
+          - { answer: 28, message: "Das ist der Anteil von A, und von T. G ist ein anderes Paar: G gehört zu C." }
+          - { answer: 44, message: "G und C zusammen. Gefragt ist nur G." }
+          - { answer: 72, message: "72 % sind alle Basen außer A. Dazu gehört auch T." }
+          - {
+              answer: 36,
+              message: "Du hast 72 % durch 2 geteilt. Dabei hast du vergessen, dass auch T zu diesen 72 % gehört.",
+            }
+        explanation: "28 % A und 28 % T, übrig bleiben 44 %. Davon sind je die Hälfte G und C."
+      - type: single-choice
+        id: fehler-finden
+        text: "Tarik hat zum Strang GATTCA den Gegenstrang CTCAGT gebaut. Er sagt: „Fertig, passt.“ Wo steckt ein Fehler?"
+        options:
+          - text: "Platz 1: G und C passen nicht zusammen."
+            correct: false
+            info: "G und C sind ein Paar. Platz 1 ist in Ordnung."
+          - text: "Platz 3: T und C sind beide klein, dort bleibt eine Lücke."
+            correct: true
+            info: "Zu T gehört A. Zwei kleine Basen lassen eine Lücke."
+          - text: "Platz 5: C und G passen nicht zusammen."
+            correct: false
+            info: "C und G sind ein Paar. Auch Platz 5 ist in Ordnung."
+          - text: "Es gibt keinen Fehler, denn ein Gegenstrang darf andere Buchstaben haben."
+            correct: false
+            info: "Andere Buchstaben allein genügen nicht. Jede Base hat genau einen Partner."
+        explanation: "Richtig wäre CTAAGT."
+      - type: single-choice
+        id: gleiche-anteile
+        text: "Zwei DNA-Stücke gleicher Länge haben beide je 25 % A, T, G und C. Tarik sagt: „Dann tragen sie dieselbe Erbinformation.“ Was stimmt?"
+        options:
+          - text: "Tarik hat recht, denn gleiche Anteile der Basen heißen gleiche Information."
+            correct: false
+            info: "Die Information steckt nicht in den Anteilen, sondern in der Reihenfolge der Basen."
+          - text: "Tarik hat nur recht, wenn beide Stücke dieselben Basenpaare enthalten, also A–T und G–C."
+            correct: false
+            info: "Beide Stücke enthalten ohnehin A–T und G–C. Entscheidend ist die Reihenfolge."
+          - text: "Die Information hängt von der Länge des Stücks ab, nicht von den Basen, die darin liegen."
+            correct: false
+            info: "Die Länge allein sagt nichts über die Information, die Basenfolge schon."
+          - text: "Die Information kann verschieden sein: Sie steckt in der Reihenfolge der Basen."
+            correct: true
+            info: "Wie bei Buchstaben: Aus den gleichen Buchstaben entstehen verschiedene Wörter."
+        explanation: "Die Reihenfolge der Basen ist die Erbinformation."
+      - type: number
+        id: kopie-erklaeren
+        text: "Ein Forscher färbt die beiden Stränge einer Doppelhelix rot, sie gelten als alt. Die Zelle kopiert die DNA zweimal hintereinander, aus einer Doppelhelix werden erst zwei, dann vier. Wie viele der vier Doppelhelices enthalten noch einen roten Strang?"
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - {
+              answer: 4,
+              message: "Jeder alte Strang bleibt nur in einer Doppelhelix. Er wird nicht weitergegeben an alle.",
+            }
+          - { answer: 1, message: "Es gibt zwei alte Stränge. Jeder liegt in einer eigenen Doppelhelix." }
+          - { answer: 0, message: "Die alten Stränge werden nicht abgebaut. Sie bleiben als Vorlage erhalten." }
+        explanation: "Bei jeder Kopie bekommt jeder Strang einen neuen Partner. Die zwei roten Stränge bleiben erhalten und liegen in zwei verschiedenen Doppelhelices."
+      - type: single-choice
+        id: messung-pruefen
+        text: "Mia hat drei Proben gemessen (Anteile der Basen in Prozent). Eine stammt nicht aus Doppelstrang-DNA. Welche, und warum?"
+        material:
+          - type: table
+            caption: Anteile der Basen in drei Proben
+            header: [Probe, A, T, G, C]
+            rows:
+              - ["1", "25 %", "25 %", "30 %", "20 %"]
+              - ["2", "30 %", "30 %", "20 %", "20 %"]
+              - ["3", "22 %", "22 %", "28 %", "28 %"]
+        options:
+          - text: "Probe 2, weil A und G verschieden sind."
+            correct: false
+            info: "A und G sind verschiedene Paare, ihre Anteile dürfen verschieden sein."
+          - text: "Probe 3, weil die Werte nicht auf 100 % kommen."
+            correct: false
+            info: "22 + 22 + 28 + 28 ergibt 100. Die Summe stimmt."
+          - text: "Probe 1, weil G und C nicht gleich sind."
+            correct: true
+            info: "Jedes G hat ein C als Partner, darum müssten beide gleich viel sein."
+          - text: "Alle drei, weil A und G in einer Doppelhelix gleich sein müssen."
+            correct: false
+            info: "A paart mit T und G mit C. Nur Partner sind gleich häufig."
+        explanation: "Bei G und C müssten die Anteile gleich sein."
+  - type: section
+    id: ausblick
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: "Auf der nächsten Seite siehst du, wie die zwei Meter DNA in den winzigen Zellkern passen: Die Zelle wickelt sie zu Chromosomen auf."

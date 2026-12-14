@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung: Befruchtung, Eizelle und Spermienzelle."
+recap: biologie/befruchtung
+recapTitles:
+  biologie/befruchtung: Befruchtung
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Befruchtung:** Ich kann Eizelle und Spermienzelle vergleichen und beschreiben, wie es zur Befruchtung kommt.
+
+      Für dieses Kapitel merk dir: Bei der Befruchtung verschmelzen eine Eizelle und eine Spermienzelle zu einer neuen Zelle. Diese Zelle teilt sich immer wieder, bis ein ganzes Lebewesen entsteht. Eizelle und Spermienzelle heißen zusammen Keimzellen. Aus dem Kapitel davor kennst du die Chromosomen: In einer Körperzelle liegen sie paarweise vor, eines vom Vater und eines von der Mutter.
+  - type: self-test
+    question: Was passiert bei der Befruchtung?
+    options:
+      - text: Eine Eizelle und eine Spermienzelle verschmelzen zu einer neuen Zelle.
+        correct: true
+        info: Aus der Verschmelzung entsteht die erste Zelle eines neuen Lebewesens.
+      - text: Eine Körperzelle teilt sich in zwei gleiche Zellen.
+        correct: false
+        info: Das ist eine Zellteilung, die du in diesem Kapitel kennenlernst. Bei der Befruchtung kommen zwei Zellen zusammen.
+      - text: Eine Eizelle teilt sich und wird zur Spermienzelle.
+        correct: false
+        info: Eizelle und Spermienzelle sind verschiedene Zellen, die von verschiedenen Eltern kommen.
+    right: Genau, zwei Keimzellen verschmelzen.
+    wrong: Schau noch einmal in die Wiederholung, bei der Befruchtung verschmelzen zwei Keimzellen.

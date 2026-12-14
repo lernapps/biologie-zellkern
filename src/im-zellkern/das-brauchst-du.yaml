@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung: Tierzelle und Pflanzenzelle, vor allem der Zellkern."
+recap: biologie/tierzelle-pflanzenzelle
+recapTitles:
+  biologie/tierzelle-pflanzenzelle: Tierzelle und Pflanzenzelle
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Tierzelle und Pflanzenzelle:** Ich kann Tier- und Pflanzenzellen an Zellmembran, Zellplasma,
+      Zellkern, Zellwand, Vakuole und Chloroplasten unterscheiden.
+
+      Für dieses Kapitel brauchst du vor allem den **Zellkern**: eine Kugel mit eigener Hülle in der Zelle. In ihm
+      liegt die Bauanleitung der Zelle, die Erbinformation. Das Kapitel zeigt, wie diese Anleitung gebaut ist.
+  - type: self-test
+    question: "Eine Forscherin entfernt einer Zelle den Zellkern. Zellmembran und Zellplasma bleiben. Was kann die Zelle auf Dauer nicht mehr?"
+    options:
+      - text: Neue Zellteile nach der Bauanleitung herstellen und sich teilen.
+        correct: true
+        info: "Die Bauanleitung liegt im Zellkern. Ohne sie kann die Zelle nichts Neues bauen und sich nicht teilen."
+      - text: Stoffe durch die Zellmembran aufnehmen.
+        correct: false
+        info: "Die Zellmembran bleibt, die Zelle nimmt Stoffe zunächst weiter auf."
+      - text: Wasser im Zellplasma halten.
+        correct: false
+        info: "Das Zellplasma bleibt bestehen und hält Wasser."
+    right: Genau, ohne Zellkern fehlt die Bauanleitung.
+    wrong: "Schau noch einmal in die Wiederholung: Im Zellkern liegt die Bauanleitung."
